@@ -552,7 +552,14 @@ pre {
 .product-page header > p,
 .product-page .product-section p { text-wrap: balance; }
 
+.catalog-hub .path .skill-art {
+  max-width: 440px;
+  margin-inline: auto;
+}
+
 .skill-detail .card img {
+  max-width: 520px;
+  margin-inline: auto;
   aspect-ratio: 1200 / 630;
   height: auto;
   object-fit: contain;

@@ -48,7 +48,7 @@ You do not need the full loop every time. Start with the part that matches what 
 
 ### [The Briefing Room](https://github.com/glichtenthal/briefing-room)
 
-![Turn messy context into a clear brief. A margin bracket groups facts, assumptions, and open questions. Claude and Codex.](assets/briefing-room-social-preview.png)
+<img src="assets/briefing-room-social-preview.png" width="520" alt="Turn messy context into a clear brief. A margin bracket groups facts, assumptions, and open questions. Claude and Codex.">
 
 Turn messy context into a brief you can think with.
 
@@ -58,7 +58,7 @@ Turn messy context into a brief you can think with.
 
 ### [Ground Truth](https://github.com/glichtenthal/ground-truth)
 
-![Ground Truth. Pressure-test ideas. Find the weakest assumption. See what holds up. Two supports hold a loaded beam while a third shows a fracture. Claude + Codex.](assets/ground-truth-social-preview.png)
+<img src="assets/ground-truth-social-preview.png" width="520" alt="Ground Truth. Pressure-test ideas. Find the weakest assumption. See what holds up. Two supports hold a loaded beam while a third shows a fracture. Claude + Codex.">
 
 Calibrated honesty and anti-sycophancy for plans, decisions, reviews, and ideas.
 
@@ -68,7 +68,7 @@ Calibrated honesty and anti-sycophancy for plans, decisions, reviews, and ideas.
 
 ### [The Quorum](https://github.com/glichtenthal/the-quorum)
 
-![The Quorum. Five expert lenses. One calibrated call. Keep dissent visible. Five people sit at a round table. One is turned at a different angle. Claude + Codex.](assets/quorum-social-preview.png)
+<img src="assets/quorum-social-preview.png" width="520" alt="The Quorum. Five expert lenses. One calibrated call. Keep dissent visible. Five people sit at a round table. One is turned at a different angle. Claude + Codex.">
 
 A five-member expert council that pressure-tests consequential decisions.
 
@@ -78,7 +78,7 @@ A five-member expert council that pressure-tests consequential decisions.
 
 ### [Test Drive](https://github.com/glichtenthal/test-drive)
 
-![Test Drive. Learn before you commit. Design a trial around the evidence that would change your mind. A gauge marks the decision threshold. Claude and Codex.](assets/test-drive-social-preview.png)
+<img src="assets/test-drive-social-preview.png" width="520" alt="Test Drive. Learn before you commit. Design a trial around the evidence that would change your mind. A gauge marks the decision threshold. Claude and Codex.">
 
 Test an idea before you trust it.
 
@@ -105,7 +105,7 @@ Applied Judgment Systems carry human-led judgment into a specific domain or stag
 
 ### [AI Project Steward](https://github.com/glichtenthal/ai-project-steward)
 
-![AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Codex and Claude Code.](assets/ai-project-steward-social-preview.png)
+<img src="assets/ai-project-steward-social-preview.png" width="520" alt="AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Codex and Claude Code.">
 
 **Bring your ideas to life with AI, while your judgment shapes what gets built.**
 

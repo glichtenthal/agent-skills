@@ -1,6 +1,6 @@
 # The Briefing Room
 
-![Turn messy context into a clear brief. A margin bracket groups facts, assumptions, and open questions. Claude and Codex.](assets/social-preview.png)
+<img src="assets/social-preview.png" width="520" alt="Turn messy context into a clear brief. A margin bracket groups facts, assumptions, and open questions. Claude and Codex.">
 
 Turn messy context into a brief you can think with.
 

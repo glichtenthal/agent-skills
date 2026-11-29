@@ -1,6 +1,6 @@
 # Test Drive
 
-![Test Drive. Learn before you commit. Design a trial around the evidence that would change your mind. A gauge marks the decision threshold. Claude and Codex.](assets/social-preview.png)
+<img src="assets/social-preview.png" width="520" alt="Test Drive. Learn before you commit. Design a trial around the evidence that would change your mind. A gauge marks the decision threshold. Claude and Codex.">
 
 Test an idea before you trust it.
 
