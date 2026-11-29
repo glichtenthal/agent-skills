@@ -13,11 +13,12 @@
   <meta property="og:description" content="Test an idea before you trust it.">
   <meta property="og:url" content="https://glichtenthal.github.io/agent-skills/test-drive/">
   <meta property="og:image" content="https://glichtenthal.github.io/agent-skills/assets/test-drive-social-preview.png">
-  <meta property="og:image:alt" content="Test Drive social preview">
+  <meta property="og:image:alt" content="Test Drive. Learn before you commit. Design a trial around the evidence that would change your mind. A gauge marks the decision threshold. Claude and Codex.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Test Drive">
   <meta name="twitter:description" content="A portable Claude and Codex skill for testing ideas, claims, and decisions through small evidence-seeking trials.">
   <meta name="twitter:image" content="https://glichtenthal.github.io/agent-skills/assets/test-drive-social-preview.png">
+  <meta name="twitter:image:alt" content="Test Drive. Learn before you commit. Design a trial around the evidence that would change your mind. A gauge marks the decision threshold. Claude and Codex.">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -251,17 +252,18 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20260903-label-scale">
+  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20261128">
 </head>
-<body>
+<body class="skill-detail">
   <main>
-    <a class="crumb" href="../">← Agent skills catalog</a>
+    <a class="crumb" href="../">← Back to catalog</a>
     <section class="hero">
       <p class="eyebrow">A portable judgment skill</p>
       <h1>Test Drive</h1>
       <p>Test an idea before you trust it. Test Drive helps people test ideas, claims, decisions, prompts, skills, strategies, data claims, and artifacts through small evidence-seeking trials.</p>
       <div class="hero-actions">
-        <a class="button primary" href="https://github.com/glichtenthal/test-drive/releases/download/v1.6.1/test-drive.skill">Install skill</a>
+        <a class="button primary" href="https://github.com/glichtenthal/test-drive/releases/download/v1.6.1/test-drive.skill">Download for Claude</a>
+        <a class="button secondary" href="https://github.com/glichtenthal/test-drive#install-for-codex">Install in Codex</a>
         <a class="button secondary" href="https://github.com/glichtenthal/test-drive/blob/main/examples/quick-demo.md">Quick demo</a>
         <a class="button secondary" href="https://github.com/glichtenthal/test-drive">View GitHub repo</a>
       </div>
@@ -269,10 +271,10 @@
 
     <section class="grid">
       <article class="card">
-        <img src="../assets/test-drive-social-preview.svg" alt="Test Drive social preview">
+        <img src="../assets/test-drive-social-preview.png" alt="Test Drive. Learn before you commit. Design a trial around the evidence that would change your mind. A gauge marks the decision threshold. Claude and Codex.">
         <div class="card-body">
           <p class="kicker">What it does</p>
-          <p>Test Drive identifies what kind of evidence would matter, chooses the smallest credible test, creates or recommends the needed artifact, and names any connector or approval gate required.</p>
+          <p>Test Drive identifies what kind of evidence would matter, chooses the smallest credible test, creates or recommends the needed artifact, and names any connector or approval gate required. For example, compare retention within customer segments: if an apparent onboarding effect disappears, that weakens the claim.</p>
         </div>
       </article>
       <aside class="list" aria-label="Best use cases">
@@ -291,7 +293,7 @@
 
     <section class="section">
       <h2>Evidence Types</h2>
-      <p>Test Drive is horizontal because it routes by evidence type, not domain.</p>
+      <p>Choose a trial based on the evidence that could change your mind.</p>
       <div class="matrix">
         <article class="matrix-item">
           <h3>Human Reaction</h3>
@@ -319,10 +321,15 @@
           <h3>Before</h3>
           <p>"I think this positioning is right, but I do not know if I am overfitting to language I personally like."</p>
         </article>
-        <article class="example-box">
-          <h3>After</h3>
-          <p>Test Drive classifies the uncertainty as Human Reaction plus Artifact Performance, drafts two message variants, defines resonance and failure signals, recommends a manual or connector-assisted posting path, and sets a learning loop.</p>
-        </article>
+        <figure class="example-box output-preview">
+          <figcaption>Illustrative evidence plan</figcaption>
+          <dl class="output-preview__rows">
+            <div class="output-preview__row"><dt>Uncertainty</dt><dd>Human reaction and artifact performance</dd></div>
+            <div class="output-preview__row"><dt>Trial</dt><dd>Two message variants, tested with a small audience</dd></div>
+            <div class="output-preview__row"><dt>Signals</dt><dd>Resonance and failure conditions</dd></div>
+            <div class="output-preview__row"><dt>Run path</dt><dd>Manual or connector-assisted, with approval boundaries</dd></div>
+          </dl>
+        </figure>
       </div>
     </section>
 
@@ -330,7 +337,7 @@
       <h2>Install</h2>
       <p>Download the packaged skill from the release, or ask Codex to install it from GitHub.</p>
       <div class="links">
-        <a class="button primary" href="https://github.com/glichtenthal/test-drive/releases/download/v1.6.1/test-drive.skill">Download .skill</a>
+        <a class="button primary" href="https://github.com/glichtenthal/test-drive/releases/download/v1.6.1/test-drive.skill">Download for Claude</a>
         <a class="button secondary" href="https://github.com/glichtenthal/test-drive">Repository instructions</a>
       </div>
     </section>

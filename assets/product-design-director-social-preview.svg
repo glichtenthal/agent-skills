@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc" font-family="Instrument Sans, Arial, sans-serif" fill="#1c2b34">
+  <title id="title">Product Design Director</title>
+  <desc id="desc">DESIGN THE EXPERIENCE. Shape how the product flows, looks, and feels to use. CODEX. A selected shape expands into the focal illustration of a composed detail view.</desc>
+  <rect width="1200" height="630" fill="#294d40"/>
+  <rect x="10" y="10" width="1180" height="610" rx="3" fill="white"/>
+  <text x="55" y="105" font-size="66" font-weight="700">Product Design Director</text>
+  <path d="M55 140 H1145" stroke="#cbd5d3" stroke-width="2"/>
+  <g fill="#005fcc" font-size="56" font-weight="700"><text x="55" y="283">DESIGN THE EXPERIENCE.</text></g>
+  <g font-size="40"><text x="55" y="371">Shape how the product flows,</text><text x="55" y="423">looks, and feels to use.</text></g>
+  <text x="55" y="508" fill="#005fcc" font-size="35" font-weight="700">CODEX</text>
+  <g transform="translate(770 204) scale(1.2)" fill="#005fcc"><g stroke="#005fcc" stroke-width="6" fill="white">
+      <rect x="18" y="59" width="102" height="125" rx="8"/>
+      <rect x="160" y="87" width="119" height="142" rx="8"/>
+    </g>
+    <g fill="#c9dff4">
+      <rect x="32" y="78" width="23" height="22" rx="4"/>
+      <rect x="32" y="145" width="23" height="22" rx="4"/>
+    </g>
+    <path d="M65 88h38m-38 68h38" stroke="#99bfe0" stroke-width="6"/>
+    <path d="M32 110h27a27 27 0 0 1-27 27z"/>
+    <circle cx="52" cy="129" r="7" fill="#95c4ed"/>
+    <path d="M65 121h36" stroke="#1c2b34" stroke-width="7"/>
+    <path d="M60 132c34 0 37 29 66 29 24 0 27-28 47-28" stroke="white" stroke-width="11" fill="none"/>
+    <path d="M60 132c34 0 37 29 66 29 24 0 27-28 47-28" stroke="#005fcc" stroke-width="5" fill="none"/>
+    <path d="M175 104h59a59 59 0 0 1-59 59z"/>
+    <circle cx="220" cy="147" r="15" fill="#95c4ed"/>
+    <path d="M176 181h80" stroke="#1c2b34" stroke-width="9"/>
+    <path d="M176 198h65m-65 11h47" stroke="#99bfe0" stroke-width="5"/></g></svg>

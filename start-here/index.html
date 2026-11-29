@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Start Here | Judgment Infrastructure for Human-Led AI</title>
-  <meta name="description" content="A practical workflow for using The Briefing Room, Ground Truth, The Quorum, and Test Drive as judgment infrastructure for human-led AI work.">
+  <meta name="description" content="Choose among four independent skills to organize context, critique a plan, weigh a decision, or test an idea.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://glichtenthal.github.io/agent-skills/start-here/">
   <meta property="og:type" content="website">
@@ -23,36 +23,40 @@
           "@id": "https://glichtenthal.github.io/agent-skills/start-here/#page",
           "url": "https://glichtenthal.github.io/agent-skills/start-here/",
           "name": "Start Here: Judgment Infrastructure for Human-Led AI",
-          "description": "A practical workflow for using four portable agent skills to support human judgment.",
+          "description": "Choose a judgment skill for the task in front of you.",
           "isPartOf": {
             "@id": "https://glichtenthal.github.io/agent-skills/#website"
+          },
+          "mainEntity": {
+            "@id": "https://glichtenthal.github.io/agent-skills/start-here/#first-use"
           }
         },
         {
-          "@type": "HowTo",
-          "@id": "https://glichtenthal.github.io/agent-skills/start-here/#howto",
-          "name": "How to use judgment infrastructure skills",
-          "description": "A four-step workflow for human-led AI judgment work.",
-          "step": [
+          "@type": "ItemList",
+          "@id": "https://glichtenthal.github.io/agent-skills/start-here/#first-use",
+          "name": "Four independent judgment skills",
+          "itemListOrder": "https://schema.org/ItemListUnordered",
+          "numberOfItems": 4,
+          "itemListElement": [
             {
-              "@type": "HowToStep",
-              "name": "Make the mess legible",
-              "text": "Use The Briefing Room to turn scattered context into a structured brief."
+              "@type": "ListItem",
+              "name": "The Briefing Room",
+              "url": "https://glichtenthal.github.io/agent-skills/briefing-room/"
             },
             {
-              "@type": "HowToStep",
-              "name": "Challenge the thinking",
-              "text": "Use Ground Truth to identify weak assumptions, missing evidence, and counterarguments."
+              "@type": "ListItem",
+              "name": "Ground Truth",
+              "url": "https://glichtenthal.github.io/agent-skills/ground-truth/"
             },
             {
-              "@type": "HowToStep",
-              "name": "Deliberate the decision",
-              "text": "Use The Quorum when the choice has real trade-offs and needs multiple expert lenses."
+              "@type": "ListItem",
+              "name": "The Quorum",
+              "url": "https://glichtenthal.github.io/agent-skills/the-quorum/"
             },
             {
-              "@type": "HowToStep",
-              "name": "Create evidence",
-              "text": "Use Test Drive to design the smallest credible test before commitment."
+              "@type": "ListItem",
+              "name": "Test Drive",
+              "url": "https://glichtenthal.github.io/agent-skills/test-drive/"
             }
           ]
         }
@@ -195,13 +199,28 @@
     .choice-table td {
       color: var(--muted);
     }
-    .choice-table td a {
-      color: var(--ink);
-      font-weight: 850;
+    #first-use td[data-label="Start with"] a {
+      color: var(--headline-accent);
+      font-weight: 600;
     }
     .choice-table tr:last-child td {
       border-bottom: 0;
     }
+    #first-use > .eyebrow { margin-bottom: 8px; }
+    .choice-table td a, .step p a { white-space: nowrap; }
+    #ready-to-build a { color: var(--headline-accent); }
+
+    .audiences { margin: 12px 0 0; }
+    .audiences > div {
+      display: grid;
+      grid-template-columns: minmax(12rem, 15rem) minmax(0, 62ch);
+      gap: 24px;
+      padding: 12px 0;
+      border-top: 1px solid var(--line);
+    }
+    .audiences dt { color: var(--ink); font-weight: 700; }
+    .audiences dd { margin: 0; color: var(--muted); }
+    .audiences > div:last-child { padding-bottom: 0; }
     .prompt-heading {
       margin-top: 24px;
     }
@@ -234,6 +253,7 @@
     @media (max-width: 760px) {
       main { width: min(100% - 28px, 640px); padding-top: 34px; }
       .flow, .paths { grid-template-columns: 1fr; }
+      .audiences > div { grid-template-columns: 1fr; gap: 3px; }
       .choice-table,
       .choice-table thead,
       .choice-table tbody,
@@ -269,50 +289,49 @@
       h1 { font-size: 1.95rem; }
     }
   </style>
-  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20260903-label-scale">
+  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20261128">
 </head>
-<body>
+<body class="guide-page">
   <main>
-    <a class="crumb" href="../">← Agent skills catalog</a>
+    <a class="crumb" href="../">← Back to catalog</a>
     <header>
-      <p class="eyebrow">A portable operating system</p>
       <h1>Start with the work you have.</h1>
-      <p>Use the smallest judgment move that helps: make context legible, challenge the thinking, deliberate the hard call, or create evidence before commitment.</p>
+      <p>Make sense of scattered notes, challenge an assumption, weigh a decision, or test an idea before you commit.</p>
       <div class="actions">
-        <a class="button primary" href="../demo/">See the full demo</a>
-        <a class="button secondary" href="../manifesto/">Read the thesis</a>
+        <a class="button secondary" href="../demo/">See a worked example</a>
       </div>
     </header>
 
-    <section class="panel" aria-labelledby="first-use">
-      <h2 id="first-use">First Use in Three Minutes</h2>
-      <p class="lead">Pick the thing closest to what you have right now. You do not need to use every skill every time.</p>
+    <section class="panel" id="first-use" aria-labelledby="chooser-heading">
+      <p class="eyebrow">Four independent skills</p>
+      <h2 id="chooser-heading">Which judgment skill fits your task?</h2>
+      <p class="lead">Start with the task closest to yours. Each skill works on its own.</p>
       <table class="choice-table">
         <thead>
           <tr>
-            <th>If you have</th>
+            <th>Your task</th>
             <th>Start with</th>
             <th>Output</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td data-label="If you have">Scattered notes, transcripts, research, or context</td>
+            <td data-label="Your task">Make sense of scattered notes, transcripts, or research</td>
             <td data-label="Start with"><a href="../briefing-room/">The Briefing Room</a></td>
             <td data-label="Output">A brief you can think with</td>
           </tr>
           <tr>
-            <td data-label="If you have">A claim, plan, draft, or idea that needs honest critique</td>
+            <td data-label="Your task">Find weak assumptions in a claim, plan, or draft</td>
             <td data-label="Start with"><a href="../ground-truth/">Ground Truth</a></td>
             <td data-label="Output">Weak assumptions, missing evidence, and sharper next steps</td>
           </tr>
           <tr>
-            <td data-label="If you have">A consequential decision with real trade-offs</td>
+            <td data-label="Your task">Weigh the trade-offs in a consequential decision</td>
             <td data-label="Start with"><a href="../the-quorum/">The Quorum</a></td>
             <td data-label="Output">Structured disagreement and a calibrated recommendation</td>
           </tr>
           <tr>
-            <td data-label="If you have">An idea, claim, or decision that needs proof before commitment</td>
+            <td data-label="Your task">Test an idea before committing to it</td>
             <td data-label="Start with"><a href="../test-drive/">Test Drive</a></td>
             <td data-label="Output">The smallest credible test and the signal that would change your mind</td>
           </tr>
@@ -344,42 +363,62 @@
     </section>
 
     <section class="panel" aria-labelledby="loop">
-      <h2 id="loop">The Judgment Loop</h2>
+      <h2 id="loop">Four ways to start</h2>
       <div class="flow">
         <article class="step">
-          <span>1</span>
           <h3>Brief</h3>
           <p><a href="../briefing-room/">The Briefing Room</a> separates the known, claimed, assumed, tense, unresolved, and useful.</p>
         </article>
         <article class="step">
-          <span>2</span>
           <h3>Critique</h3>
           <p><a href="../ground-truth/">Ground Truth</a> names the weakest assumption, strongest counterargument, and missing evidence.</p>
         </article>
         <article class="step">
-          <span>3</span>
           <h3>Deliberate</h3>
           <p><a href="../the-quorum/">The Quorum</a> convenes multiple lenses when the decision has real trade-offs.</p>
         </article>
         <article class="step">
-          <span>4</span>
           <h3>Test</h3>
           <p><a href="../test-drive/">Test Drive</a> turns a plausible idea, claim, or decision into an evidence-seeking trial.</p>
         </article>
       </div>
       <p>You can enter the loop anywhere. A clean brief may go straight to action. A high-stakes decision may need The Quorum. A claim that only needs evidence can go directly to Test Drive.</p>
-      <p><strong>Ready to build?</strong> <a href="../ai-project-steward/">AI Project Steward</a> helps the human and AI manage the build as a whole—from visible choices and approvals through decision continuity and verification. Use it independently, after the loop, or as the human-led operating layer within a broader AI build harness.</p>
+      <p id="ready-to-build"><strong>Ready to build?</strong><br>
+        <a href="../ai-project-steward/">AI Project Steward</a> helps the human and AI manage the build as a whole—from visible choices and approvals through decision continuity and verification. Use it independently, after the loop, or as the human-led operating layer within a broader AI build harness.</p>
     </section>
 
     <section class="panel" aria-labelledby="who">
       <h2 id="who">Who This Helps</h2>
-      <ul>
-        <li>Founders and operators turning noisy context into decisions.</li>
-        <li>Product and strategy teams pressure-testing plans before roadmap commitment.</li>
-        <li>Researchers and analysts separating evidence from interpretation.</li>
-        <li>Writers and creators testing whether an idea, message, or argument actually lands.</li>
-        <li>Job seekers and career changers organizing context before consequential choices.</li>
-      </ul>
+      <dl class="audiences">
+        <div>
+          <dt>Founders and operators</dt>
+          <dd>Turn conflicting advice and customer feedback into a decision about where to spend the team’s time.</dd>
+        </div>
+        <div>
+          <dt>Go-to-market teams</dt>
+          <dd>In sales, marketing, or customer success, compare buyer and customer feedback with The Briefing Room, or try new messaging with Test Drive.</dd>
+        </div>
+        <div>
+          <dt>Product managers and strategy teams</dt>
+          <dd>Challenge a feature request’s assumptions with Ground Truth, or weigh competing roadmap priorities with The Quorum.</dd>
+        </div>
+        <div>
+          <dt>Engineers</dt>
+          <dd>Use Ground Truth to question whether a bottleneck warrants a rewrite, or Test Drive to design a benchmark.</dd>
+        </div>
+        <div>
+          <dt>Researchers and analysts</dt>
+          <dd>Separate what the sources show from what you infer.</dd>
+        </div>
+        <div>
+          <dt>Writers and creators</dt>
+          <dd>Test whether readers take away the point you meant to make.</dd>
+        </div>
+        <div>
+          <dt>Job seekers and career changers</dt>
+          <dd>Compare offers against your priorities and identify what you still need to learn.</dd>
+        </div>
+      </dl>
     </section>
 
     <footer>

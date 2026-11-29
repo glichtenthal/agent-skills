@@ -1,32 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
-  <defs>
-    <linearGradient id="brBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0F4C81"/>
-      <stop offset="1" stop-color="#08233F"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="640" fill="url(#brBg)"/>
-  <rect x="64" y="64" width="1152" height="512" rx="28" fill="none" stroke="#73E6FF" stroke-width="2" opacity="0.46"/>
-  <rect x="92" y="92" width="1096" height="456" rx="22" fill="#FFFFFF" opacity="0.08"/>
-  <text x="112" y="184" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800">The Briefing Room</text>
-  <text x="118" y="254" fill="#73E6FF" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Turn messy context into</text>
-  <text x="118" y="308" fill="#73E6FF" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">a brief you can think with</text>
-  <text x="118" y="378" fill="#D8F7FF" font-family="Arial, Helvetica, sans-serif" font-size="30">Facts. Claims. Assumptions.</text>
-  <text x="118" y="418" fill="#D8F7FF" font-family="Arial, Helvetica, sans-serif" font-size="30">Tensions. Open questions. Next use.</text>
-  <rect x="118" y="478" width="358" height="54" rx="27" fill="#73E6FF"/>
-  <text x="146" y="514" fill="#08233F" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800">Claude + Codex agent skill</text>
-  <g transform="translate(720 154)">
-    <rect x="0" y="0" width="382" height="330" rx="20" fill="#FFFFFF" opacity="0.14" stroke="#73E6FF" stroke-width="2"/>
-    <rect x="34" y="38" width="150" height="16" rx="8" fill="#73E6FF"/>
-    <rect x="34" y="80" width="312" height="10" rx="5" fill="#D8F7FF" opacity="0.82"/>
-    <rect x="34" y="110" width="260" height="10" rx="5" fill="#D8F7FF" opacity="0.64"/>
-    <rect x="34" y="156" width="78" height="28" rx="14" fill="#73E6FF" opacity="0.92"/>
-    <rect x="126" y="156" width="84" height="28" rx="14" fill="#FFFFFF" opacity="0.18" stroke="#73E6FF" stroke-width="1"/>
-    <rect x="224" y="156" width="98" height="28" rx="14" fill="#FFFFFF" opacity="0.18" stroke="#73E6FF" stroke-width="1"/>
-    <line x1="34" y1="224" x2="346" y2="224" stroke="#73E6FF" stroke-width="2" opacity="0.72"/>
-    <circle cx="70" cy="262" r="12" fill="#73E6FF"/>
-    <circle cx="176" cy="262" r="12" fill="#73E6FF"/>
-    <circle cx="282" cy="262" r="12" fill="#73E6FF"/>
-    <path d="M70 262 H176 H282" fill="none" stroke="#D8F7FF" stroke-width="3" opacity="0.72"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc" font-family="Instrument Sans, Arial, sans-serif" fill="#1c2b34">
+  <title id="title">The Briefing Room</title>
+  <desc id="desc">Turn messy context into a clear brief. A margin bracket groups facts, assumptions, and open questions. Claude and Codex.</desc>
+  <rect width="1200" height="630" fill="#294d40"/>
+  <rect x="10" y="10" width="1180" height="610" rx="3" fill="white"/>
+  <text x="55" y="105" font-size="66" font-weight="700">The Briefing Room</text>
+  <path d="M55 140 H1145" stroke="#cbd5d3" stroke-width="2"/>
+  <g fill="#005fcc" font-size="56" font-weight="700">
+    <text x="55" y="250">TURN MESSY CONTEXT</text>
+    <text x="55" y="318">INTO A CLEAR BRIEF.</text>
   </g>
-</svg>
+  <g font-size="40">
+    <text x="55" y="399">Separate facts from assumptions.</text>
+  </g>
+  <text x="55" y="484" fill="#005fcc" font-size="35" font-weight="700">CLAUDE + CODEX</text>
+  <g transform="translate(750 178) scale(1.35)"><g stroke="#005fcc" stroke-width="13" fill="none" stroke-linejoin="round">
+      <path d="M79 43H43v179h36"/>
+      <circle cx="112" cy="67" r="16" fill="#005fcc"/>
+      <circle cx="112" cy="133" r="16"/><path d="M112 117a16 16 0 0 0 0 32Z" stroke="none" fill="#005fcc"/>
+      <circle cx="112" cy="199" r="16"/>
+      <path d="M151 67h79m-79 66h59m-59 66h39"/>
+    </g></g></svg>

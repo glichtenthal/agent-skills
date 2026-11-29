@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <!--
   THE QUORUM — report scaffold. Fill the {{TOKENS}} and repeat the marked blocks.
-  - Duplicate <!-- MEMBER CARD --> per seated member (5, or 6 with the Steward). Delete unused.
-  - Duplicate <!-- SPREAD ROW --> per member.
-  - Duplicate <!-- PEER ROW --> per member (A–E/F).
+  - Duplicate MEMBER CARD per seated member (5, or 6 with the Steward). Delete unused.
+  - Duplicate SPREAD ROW per member.
+  - Duplicate PEER ROW per member (A–E/F).
   - Group spread rows by backed option so clustering/splits read at a glance.
   - Confidence sets the dot fill: high = solid lime, medium = half, low = outline.
   - Keep it honest: if the room split, the spread should LOOK split.
@@ -11,6 +11,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Quorum — {{SHORT_TITLE}}</title>
 <style>
@@ -47,7 +48,7 @@
   .dot.low{background:transparent}
 
   /* member cards */
-  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
   .card{background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:20px;
     transition:border-color .15s}
   .card:hover{border-color:var(--lime)}
@@ -90,7 +91,7 @@
 </style>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
 
   <div class="eyebrow">The Quorum</div>
   <h1>{{QUESTION}}</h1>
@@ -167,6 +168,6 @@
 
   <div class="foot">Convened by The Quorum · disagreement is the feature, not the bug</div>
 
-</div>
+</main>
 </body>
 </html>

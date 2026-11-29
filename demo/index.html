@@ -45,7 +45,7 @@
       margin: 0;
       background: var(--page);
       color: var(--ink);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-family: "Instrument Sans", "Avenir Next", Avenir, "Helvetica Neue", Helvetica, Arial, sans-serif;
       line-height: 1.58;
     }
     main {
@@ -138,11 +138,11 @@
       h1 { font-size: 1.95rem; }
     }
   </style>
-  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20260903-label-scale">
+  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20261128">
 </head>
 <body>
   <main>
-    <a class="crumb" href="../">← Agent skills catalog</a>
+    <a class="crumb" href="../">← Back to catalog</a>
     <header>
       <p class="eyebrow">The judgment loop in practice</p>
       <h1>One scenario. Four judgment moves.</h1>
@@ -155,56 +155,88 @@
 
     <section class="section scenario">
       <h2>Scenario</h2>
-      <p>Our team thinks onboarding is too complicated. Sales says prospects ask for simpler setup. Support says new customers are confused by permissions. Product says activation is stable. Data says the problem may only affect enterprise customers. Leadership wants to know whether we should rebuild onboarding next quarter or focus on segmentation and targeted setup help.</p>
+      <p>Our team thinks customer onboarding is too complicated. Sales says prospects ask for simpler setup. Support says new customers are confused by permissions. Product says activation is stable. Data says the problem may only affect enterprise customers. Leadership wants to know whether we should rebuild onboarding next quarter or focus on segmentation and targeted setup help.</p>
     </section>
 
-    <section class="section">
-      <h2>1. Make the Mess Legible</h2>
-      <p>Use <a href="../briefing-room/">The Briefing Room</a> to separate the raw context into facts, claims, assumptions, tensions, open questions, and next use.</p>
-      <pre>Use The Briefing Room on this messy context. Separate facts, claims, assumptions, tensions, contradictions, open questions, and the best next use.</pre>
-      <ul>
-        <li>Facts separate from claims.</li>
-        <li>The activation-versus-confusion tension becomes visible.</li>
-        <li>The brief identifies what kind of thinking should happen next.</li>
-      </ul>
-    </section>
+    <p class="demo-note">These are illustrative outputs. The team could stop after it identifies the missing segment evidence. Each skill also works on its own.</p>
+
+    <ol class="demo-flow" aria-label="Four judgment moves applied to the onboarding scenario">
+      <li class="demo-step">
+        <h2>1. Make the mess legible</h2>
+        <p>Use <a href="../briefing-room/">The Briefing Room</a> to separate sources, claims, assumptions, and open questions.</p>
+        <figure class="output-preview">
+          <figcaption>Illustrative brief outline</figcaption>
+          <dl class="output-preview__rows">
+            <div class="output-preview__row"><dt>Source reports</dt><dd>Support hears confusion about permissions</dd></div>
+            <div class="output-preview__row"><dt>Claim</dt><dd>Onboarding is too complicated</dd></div>
+            <div class="output-preview__row"><dt>Tension</dt><dd>Confusion reports; activation appears stable</dd></div>
+            <div class="output-preview__row"><dt>Question</dt><dd>Is friction concentrated in enterprise?</dd></div>
+          </dl>
+        </figure>
+        <details class="demo-prompt">
+          <summary>Show suggested prompt</summary>
+          <pre>Use The Briefing Room on this messy context. Separate facts, claims, assumptions, tensions, contradictions, open questions, and the best next use.</pre>
+        </details>
+      </li>
+
+      <li class="demo-step">
+        <h2>2. Challenge the thinking</h2>
+        <p>Use <a href="../ground-truth/">Ground Truth</a> to test the diagnosis before committing to a solution.</p>
+        <figure class="output-preview">
+          <figcaption>Illustrative critique outline</figcaption>
+          <dl class="output-preview__rows">
+            <div class="output-preview__row"><dt>Assumption</dt><dd>Reported confusion means the flow needs a rebuild</dd></div>
+            <div class="output-preview__row"><dt>Alternative</dt><dd>The friction may be limited to one segment</dd></div>
+            <div class="output-preview__row"><dt>Evidence gap</dt><dd>Segment-level setup friction is not established</dd></div>
+            <div class="output-preview__row"><dt>Next move</dt><dd>Diagnose before committing roadmap time</dd></div>
+          </dl>
+        </figure>
+        <details class="demo-prompt">
+          <summary>Show suggested prompt</summary>
+          <pre>Use Ground Truth on this brief. Do not validate the current diagnosis by default. Identify the weakest assumption, strongest counterargument, missing evidence, and what should happen before we commit roadmap time.</pre>
+        </details>
+      </li>
+
+      <li class="demo-step">
+        <h2>3. Deliberate the decision</h2>
+        <p>Use <a href="../the-quorum/">The Quorum</a> when leadership needs visible trade-offs and disagreement.</p>
+        <figure class="output-preview">
+          <figcaption>Questions the decision record should preserve</figcaption>
+          <dl class="output-preview__rows">
+            <div class="output-preview__row"><dt>Options</dt><dd>Rebuild onboarding or diagnose targeted friction</dd></div>
+            <div class="output-preview__row"><dt>Lenses</dt><dd>Urgency, reversibility, cost, and pressure</dd></div>
+            <div class="output-preview__row"><dt>Dissent</dt><dd>Which trade-offs remain unresolved?</dd></div>
+            <div class="output-preview__row"><dt>Synthesis</dt><dd>Calibrated recommendation and pre-mortem</dd></div>
+          </dl>
+        </figure>
+        <details class="demo-prompt">
+          <summary>Show suggested prompt</summary>
+          <pre>Use The Quorum on this decision: should we rebuild onboarding next quarter, or run a targeted diagnostic path around segment-specific onboarding friction first? Preserve disagreement and give me a calibrated recommendation with a pre-mortem.</pre>
+        </details>
+      </li>
+
+      <li class="demo-step">
+        <h2>4. Create evidence</h2>
+        <p>Use <a href="../test-drive/">Test Drive</a> to design the smallest credible evidence loop.</p>
+        <figure class="output-preview">
+          <figcaption>Illustrative evidence plan</figcaption>
+          <dl class="output-preview__rows">
+            <div class="output-preview__row"><dt>Evidence type</dt><dd>Segment-specific setup friction</dd></div>
+            <div class="output-preview__row"><dt>Smallest test</dt><dd>Compare reported friction by segment</dd></div>
+            <div class="output-preview__row"><dt>Signals</dt><dd>What would support or weaken the diagnosis?</dd></div>
+            <div class="output-preview__row"><dt>Run path</dt><dd>Approval gate and manual fallback</dd></div>
+          </dl>
+        </figure>
+        <details class="demo-prompt">
+          <summary>Show suggested prompt</summary>
+          <pre>Use Test Drive to design the smallest credible test for whether onboarding complexity is the real problem. Include evidence type, smallest credible test, artifact needed, connector path, approval gate, support signals, weaken signals, and learning loop.</pre>
+        </details>
+      </li>
+    </ol>
 
     <section class="section">
-      <h2>2. Challenge the Thinking</h2>
-      <p>Use <a href="../ground-truth/">Ground Truth</a> to challenge the diagnosis before the team commits to a solution.</p>
-      <pre>Use Ground Truth on this brief. Do not validate the current diagnosis by default. Identify the weakest assumption, strongest counterargument, missing evidence, and what should happen before we commit roadmap time.</pre>
-      <ul>
-        <li>The jump from "users are confused" to "rebuild onboarding" gets tested.</li>
-        <li>Alternative explanations become visible.</li>
-        <li>The recommendation shifts toward evidence before commitment.</li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <h2>3. Deliberate the Decision</h2>
-      <p>Use <a href="../the-quorum/">The Quorum</a> if leadership needs a real decision with visible trade-offs.</p>
-      <pre>Use The Quorum on this decision: should we rebuild onboarding next quarter, or run a targeted diagnostic path around segment-specific onboarding friction first? Preserve disagreement and give me a calibrated recommendation with a pre-mortem.</pre>
-      <ul>
-        <li>Multiple lenses independently assess the trade-off.</li>
-        <li>The council distinguishes urgency, reversibility, execution cost, and political pressure.</li>
-        <li>The chairman gives a calibrated recommendation and preserves dissent.</li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <h2>4. Create Evidence</h2>
-      <p>Use <a href="../test-drive/">Test Drive</a> to design the smallest credible evidence loop.</p>
-      <pre>Use Test Drive to design the smallest credible test for whether onboarding complexity is the real problem. Include evidence type, smallest credible test, artifact needed, connector path, approval gate, support signals, weaken signals, and learning loop.</pre>
-      <ul>
-        <li>The skill identifies the evidence type.</li>
-        <li>It proposes a small test and names connector needs or manual fallbacks.</li>
-        <li>It defines what would support, weaken, or change the plan.</li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <h2>What This Shows</h2>
-      <p>The bundle is not a chain of prompts. It is a judgment loop: make context readable, keep reasoning honest, deliberate consequential trade-offs, and create evidence before commitment. Use the smallest part of the loop that matches the situation.</p>
+      <h2>What the team could do next</h2>
+      <p>The team could pause the rebuild and compare setup problems by customer segment. If the same friction appears across segments, that would strengthen the case for a shared fix.</p>
     </section>
   </main>
 </body>

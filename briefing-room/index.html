@@ -13,11 +13,12 @@
   <meta property="og:description" content="Turn messy context into a brief you can think with.">
   <meta property="og:url" content="https://glichtenthal.github.io/agent-skills/briefing-room/">
   <meta property="og:image" content="https://glichtenthal.github.io/agent-skills/assets/briefing-room-social-preview.png">
-  <meta property="og:image:alt" content="The Briefing Room social preview">
+  <meta property="og:image:alt" content="Turn messy context into a clear brief. A margin bracket groups facts, assumptions, and open questions. Claude and Codex.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The Briefing Room">
   <meta name="twitter:description" content="A portable Claude and Codex skill for organizing messy context into a structured brief.">
   <meta name="twitter:image" content="https://glichtenthal.github.io/agent-skills/assets/briefing-room-social-preview.png">
+  <meta name="twitter:image:alt" content="Turn messy context into a clear brief. A margin bracket groups facts, assumptions, and open questions. Claude and Codex.">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -252,9 +253,9 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20260903-label-scale">
+  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20261128">
 </head>
-<body>
+<body class="skill-detail">
   <main>
     <a class="crumb" href="../">Back to catalog</a>
     <header class="hero">
@@ -262,7 +263,8 @@
       <h1>The Briefing Room</h1>
       <p>Turn messy notes, transcripts, research dumps, meeting context, customer feedback, and personal sensemaking into a structured brief you can actually think with.</p>
       <div class="hero-actions">
-        <a class="button primary" href="https://github.com/glichtenthal/briefing-room/releases/download/v1.2.1/briefing-room.skill">Install skill</a>
+        <a class="button primary" href="https://github.com/glichtenthal/briefing-room/releases/download/v1.2.1/briefing-room.skill">Download for Claude</a>
+        <a class="button secondary" href="https://github.com/glichtenthal/briefing-room#install-for-codex">Install in Codex</a>
         <a class="button secondary" href="https://github.com/glichtenthal/briefing-room/blob/main/examples/quick-demo.md">Quick demo</a>
         <a class="button secondary" href="https://github.com/glichtenthal/briefing-room">View repo</a>
       </div>
@@ -270,7 +272,7 @@
 
     <section class="grid">
       <article class="card">
-        <img src="../assets/briefing-room-social-preview.svg" alt="The Briefing Room social preview">
+        <img src="../assets/briefing-room-social-preview.png" alt="Turn messy context into a clear brief. A margin bracket groups facts, assumptions, and open questions. Claude and Codex.">
         <div class="card-body">
           <div class="kicker">Best for</div>
           <p>Messy information that needs structure before critique, planning, drafting, research, or decision-making.</p>
@@ -282,8 +284,8 @@
       </article>
       <div class="list">
         <article class="list-item card">
-          <div class="kicker">Use cases people search for</div>
-          <p>AI skill for messy notes, meeting transcript summarizer with structure, research synthesis workflow, customer feedback synthesis, and personal sensemaking with AI.</p>
+          <div class="kicker">A brief in practice</div>
+          <p>Two customers mentioned setup friction. That observation belongs under facts. The idea that all customers need a simpler setup belongs under assumptions.</p>
         </article>
         <article class="list-item card">
           <div class="kicker">How it helps</div>
@@ -313,10 +315,15 @@
           <h3>Before</h3>
           <p>Three meeting notes, two customer complaints, a half-written product idea, and a nagging question about whether the problem is real or just loud.</p>
         </article>
-        <article class="example-box">
-          <h3>After</h3>
-          <p>A brief that separates customer facts from founder interpretation, names the key assumption, surfaces the unresolved tension, and lists the questions that would clarify the next move.</p>
-        </article>
+        <figure class="example-box output-preview">
+          <figcaption>Illustrative brief outline</figcaption>
+          <dl class="output-preview__rows">
+            <div class="output-preview__row"><dt>Facts</dt><dd>What the customer sources directly support</dd></div>
+            <div class="output-preview__row"><dt>Interpretation</dt><dd>What the founder believes those facts mean</dd></div>
+            <div class="output-preview__row"><dt>Tension</dt><dd>Whether the problem is real or especially visible</dd></div>
+            <div class="output-preview__row"><dt>Next question</dt><dd>What would clarify the best next move</dd></div>
+          </dl>
+        </figure>
       </div>
     </section>
 

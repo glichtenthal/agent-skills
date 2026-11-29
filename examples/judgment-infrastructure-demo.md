@@ -5,7 +5,7 @@ This demo shows how the four skills work together. The point is not to force eve
 ## Scenario
 
 ```text
-Our team thinks onboarding is too complicated. Sales says prospects ask for simpler setup.
+Our team thinks customer onboarding is too complicated. Sales says prospects ask for simpler setup.
 Support says new customers are confused by permissions. Product says activation is stable.
 Data says the problem may only affect enterprise customers. Leadership wants to know whether
 we should rebuild onboarding next quarter or focus on segmentation and targeted setup help.

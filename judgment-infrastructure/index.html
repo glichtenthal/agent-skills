@@ -13,8 +13,9 @@
   <meta property="og:description" content="Four independent skills for making context legible, challenging thinking, deliberating decisions, and creating evidence.">
   <meta property="og:url" content="https://glichtenthal.github.io/agent-skills/judgment-infrastructure/">
   <meta property="og:image" content="https://glichtenthal.github.io/agent-skills/assets/catalog-social-preview.png">
+  <meta property="og:image:alt" content="Your judgment guides the work. Bring your own context, critique, and evidence to AI-assisted work. Seven independent skills. An open palm holds seven separate tiles, four above three.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20261116-collection">
+  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20261128">
   <style>
     .collection { margin-top: 40px; }
     .collection-grid {
@@ -33,16 +34,10 @@
       border-radius: 10px;
       background: var(--panel);
     }
-    .collection-card img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 2.4 / 1;
-      border-radius: 6px;
-      object-fit: cover;
-    }
     .collection-card h2 { margin: 0; font-size: 1.5rem; }
     .collection-card p { margin: 0; color: var(--muted); }
     .collection-card .actions { margin-top: auto; padding-top: 4px; }
+    .collection-card .output-preview { margin-top: 2px; }
     .collection-note {
       margin-top: 28px;
       padding: 22px 24px;
@@ -57,60 +52,97 @@
     }
   </style>
 </head>
-<body>
-  <main class="product-page">
-    <a class="crumb" href="../">← Judgment Infrastructure catalog</a>
+<body class="product-page">
+  <main>
+    <a class="crumb" href="../">← Back to catalog</a>
     <header>
-      <p class="eyebrow">Four independent skills</p>
-      <h1>Judgment Infrastructure</h1>
-      <p>Choose the skill that fits the work in front of you. Use one on its own, or combine them when a decision calls for a fuller loop.</p>
+      <h1>Judgment skills</h1>
+      <p>Compare four independent skills for organizing context, challenging a claim, weighing a choice, or designing a test. Start with the one that fits your work.</p>
       <div class="actions">
-        <a class="button primary" href="https://github.com/glichtenthal/agent-skills#install-the-four-core-skills-for-codex">Install the suite for Codex</a>
-        <a class="button secondary" href="../start-here/">See how they fit together</a>
+        <a class="button primary" href="../start-here/#first-use">Match your task to a judgment skill</a>
+        <a class="button secondary" href="https://github.com/glichtenthal/agent-skills#install-the-four-core-skills-for-codex">Install all four in Codex</a>
       </div>
     </header>
 
     <section class="collection" aria-label="The four Judgment Infrastructure skills">
       <div class="collection-grid">
         <article class="collection-card">
-          <img src="../assets/briefing-room-social-preview.svg" alt="">
           <h2>The Briefing Room</h2>
           <p>Turn scattered notes, research, transcripts, or context into a brief you can think with.</p>
+          <figure class="output-preview">
+            <figcaption>Example brief structure</figcaption>
+            <dl class="output-preview__rows">
+              <div class="output-preview__row"><dt>Facts</dt><dd>What each source directly supports</dd></div>
+              <div class="output-preview__row"><dt>Assumptions</dt><dd>What interpretations depend on</dd></div>
+              <div class="output-preview__row"><dt>Tensions</dt><dd>Where accounts or evidence differ</dd></div>
+              <div class="output-preview__row"><dt>Open questions</dt><dd>What to clarify next</dd></div>
+            </dl>
+          </figure>
           <div class="actions">
             <a class="button secondary" href="../briefing-room/">Explore skill</a>
-            <a class="button secondary" href="https://github.com/glichtenthal/agent-skills/tree/main/judgment-infrastructure/briefing-room">View skill folder</a>
-            <a class="button primary" href="https://github.com/glichtenthal/briefing-room">Open standalone source</a>
+            <a class="button primary" href="https://github.com/glichtenthal/briefing-room/releases/download/v1.2.1/briefing-room.skill">Download for Claude</a>
+            <a class="button secondary" href="https://github.com/glichtenthal/briefing-room#install-for-codex">Install in Codex</a>
           </div>
+          <p class="collection-source"><a href="https://github.com/glichtenthal/briefing-room">View standalone source</a></p>
         </article>
         <article class="collection-card">
-          <img src="../assets/ground-truth-social-preview.svg" alt="">
           <h2>Ground Truth</h2>
           <p>Pressure-test a claim, plan, draft, or idea with calibrated honesty and useful critique.</p>
+          <figure class="output-preview">
+            <figcaption>Example critique structure</figcaption>
+            <dl class="output-preview__rows">
+              <div class="output-preview__row"><dt>Assumption</dt><dd>What must be true for the plan to work</dd></div>
+              <div class="output-preview__row"><dt>Counterpoint</dt><dd>The strongest alternative explanation</dd></div>
+              <div class="output-preview__row"><dt>Evidence gap</dt><dd>What is not established yet</dd></div>
+              <div class="output-preview__row"><dt>Next step</dt><dd>What to check before committing</dd></div>
+            </dl>
+          </figure>
           <div class="actions">
             <a class="button secondary" href="../ground-truth/">Explore skill</a>
-            <a class="button secondary" href="https://github.com/glichtenthal/agent-skills/tree/main/judgment-infrastructure/ground-truth">View skill folder</a>
-            <a class="button primary" href="https://github.com/glichtenthal/ground-truth">Open standalone source</a>
+            <a class="button primary" href="https://github.com/glichtenthal/ground-truth/releases/download/v1.2/ground-truth.skill">Download for Claude</a>
+            <a class="button secondary" href="https://github.com/glichtenthal/ground-truth#install-for-codex">Install in Codex</a>
           </div>
+          <p class="collection-source"><a href="https://github.com/glichtenthal/ground-truth">View standalone source</a></p>
         </article>
         <article class="collection-card">
-          <img src="../assets/quorum-social-preview.svg" alt="">
           <h2>The Quorum</h2>
           <p>Deliberate consequential decisions through multiple expert lenses, without hiding disagreement.</p>
+          <figure class="output-preview">
+            <figcaption>Five independent lenses, then a synthesis</figcaption>
+            <ul class="output-preview__lenses" aria-label="Analyst, skeptic, operator, strategist, and reframer">
+              <li>Analyst</li><li>Skeptic</li><li>Operator</li><li>Strategist</li><li>Reframer</li>
+            </ul>
+            <dl class="output-preview__rows">
+              <div class="output-preview__row"><dt>Alignment</dt><dd>Where perspectives agree</dd></div>
+              <div class="output-preview__row"><dt>Dissent</dt><dd>What remains unresolved</dd></div>
+              <div class="output-preview__row"><dt>Synthesis</dt><dd>A calibrated call with confidence</dd></div>
+            </dl>
+          </figure>
           <div class="actions">
             <a class="button secondary" href="../the-quorum/">Explore skill</a>
-            <a class="button secondary" href="https://github.com/glichtenthal/agent-skills/tree/main/judgment-infrastructure/the-quorum">View skill folder</a>
-            <a class="button primary" href="https://github.com/glichtenthal/the-quorum">Open standalone source</a>
+            <a class="button primary" href="https://github.com/glichtenthal/the-quorum/releases/download/v1.4.1/the-quorum.skill">Download for Claude</a>
+            <a class="button secondary" href="https://github.com/glichtenthal/the-quorum#install-for-codex">Install in Codex</a>
           </div>
+          <p class="collection-source"><a href="https://github.com/glichtenthal/the-quorum">View standalone source</a></p>
         </article>
         <article class="collection-card">
-          <img src="../assets/test-drive-social-preview.svg" alt="">
           <h2>Test Drive</h2>
           <p>Find the smallest credible test that can create evidence before you commit to an idea.</p>
+          <figure class="output-preview">
+            <figcaption>Example evidence plan</figcaption>
+            <ol class="output-preview__steps">
+              <li><strong>Question</strong><span>What is uncertain?</span></li>
+              <li><strong>Test</strong><span>Smallest useful trial</span></li>
+              <li><strong>Signals</strong><span>Support or weaken</span></li>
+              <li><strong>Decision</strong><span>What changes next?</span></li>
+            </ol>
+          </figure>
           <div class="actions">
             <a class="button secondary" href="../test-drive/">Explore skill</a>
-            <a class="button secondary" href="https://github.com/glichtenthal/agent-skills/tree/main/judgment-infrastructure/test-drive">View skill folder</a>
-            <a class="button primary" href="https://github.com/glichtenthal/test-drive">Open standalone source</a>
+            <a class="button primary" href="https://github.com/glichtenthal/test-drive/releases/download/v1.6.1/test-drive.skill">Download for Claude</a>
+            <a class="button secondary" href="https://github.com/glichtenthal/test-drive#install-for-codex">Install in Codex</a>
           </div>
+          <p class="collection-source"><a href="https://github.com/glichtenthal/test-drive">View standalone source</a></p>
         </article>
       </div>
     </section>

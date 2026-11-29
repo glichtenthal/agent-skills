@@ -37,7 +37,7 @@
   .dot.medium{background:linear-gradient(90deg,var(--lime) 50%,transparent 50%)}
   .dot.low{background:transparent}
   .dot.none{border-style:dashed;background:transparent}
-  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
   .card{background:var(--ink-2);border:1px solid var(--line);border-radius:14px;padding:20px;
     transition:border-color .15s}
   .card:hover{border-color:var(--lime)}
@@ -73,10 +73,12 @@
   .minority .h{color:var(--warn)}
   .dealbreaker{color:var(--warn)}
   .foot{margin-top:40px;text-align:center;color:var(--muted);font-size:12px}
+  nav {margin-bottom:22px;color:var(--muted);font-size:14px} nav a{color:var(--lime);display:inline-block;padding:4px 0;text-underline-offset:3px}
 </style>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
+  <nav aria-label="Report navigation"><a href="../../../the-quorum/">The Quorum</a> · <a href="#synthesis">Jump to the call and dissent</a></nav>
 
   <div class="eyebrow">The Quorum</div>
   <h1>Where should our next dollar of growth come from?</h1>
@@ -195,7 +197,7 @@
     <div class="p"><span class="lbl">E</span>Notes the acquire-vs-expand fight mostly dissolves once you answer one question: does the base hold? If yes, it's C's timing call. If no, both options are just different ways to fund churn. The debate everyone's having is the second question. The first one is the one that matters.</div>
   </div>
 
-  <h2>Chairman's Synthesis</h2>
+  <h2 id="synthesis">Chairman's Synthesis</h2>
   <div class="chair">
     <div class="block">
       <div class="h">Where the room landed</div>
@@ -225,6 +227,6 @@
 
   <div class="foot">Convened by The Quorum · disagreement is the feature, not the bug · illustrative example</div>
 
-</div>
+</main>
 </body>
 </html>

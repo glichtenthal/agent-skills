@@ -1,31 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1F3A"/>
-      <stop offset="0.55" stop-color="#123C8C"/>
-      <stop offset="1" stop-color="#071B4A"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="640" fill="url(#bg)"/>
-  <rect x="62" y="62" width="1156" height="516" rx="28" fill="none" stroke="#9EE7FF" stroke-width="2" opacity="0.42"/>
-  <text x="104" y="156" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="800">Judgment Infrastructure</text>
-  <text x="104" y="226" fill="#E2F075" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">for Human-Led AI</text>
-  <text x="108" y="320" fill="#D7F6FF" font-family="Arial, Helvetica, sans-serif" font-size="30">Portable skills by Greg Lichtenthal</text>
-  <text x="108" y="364" fill="#D7F6FF" font-family="Arial, Helvetica, sans-serif" font-size="30">for creativity, judgment, and agency.</text>
-  <g transform="translate(790 116)">
-    <rect x="0" y="0" width="316" height="78" rx="18" fill="#FFFFFF" opacity="0.14" stroke="#73E6FF" stroke-width="2"/>
-    <rect x="38" y="96" width="316" height="78" rx="18" fill="#FFFFFF" opacity="0.12" stroke="#E2F075" stroke-width="2"/>
-    <rect x="0" y="192" width="316" height="78" rx="18" fill="#FFFFFF" opacity="0.15" stroke="#9EE7FF" stroke-width="2"/>
-    <rect x="38" y="288" width="316" height="78" rx="18" fill="#FFFFFF" opacity="0.13" stroke="#74E6FF" stroke-width="2"/>
-    <text x="24" y="34" fill="#73E6FF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800">The Briefing Room</text>
-    <text x="24" y="60" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="16">Organize the mess</text>
-    <text x="62" y="130" fill="#E2F075" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800">Ground Truth</text>
-    <text x="62" y="156" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="16">Pressure-test thinking</text>
-    <text x="24" y="226" fill="#9EE7FF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800">The Quorum</text>
-    <text x="24" y="252" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="16">Deliberate decisions</text>
-    <text x="62" y="322" fill="#74E6FF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800">Test Drive</text>
-    <text x="62" y="348" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="16">Test before trusting</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc" font-family="Instrument Sans, Arial, sans-serif" fill="#1c2b34">
+  <title id="title">Judgment Infrastructure for Human-Led AI</title>
+  <desc id="desc">Your judgment guides the work. Bring your own context, critique, and evidence to AI-assisted work. Seven independent skills. An open palm holds seven separate tiles, four above three.</desc>
+  <rect width="1200" height="630" fill="#294d40"/>
+  <rect x="10" y="10" width="1180" height="610" rx="3" fill="white"/>
+  <text x="55" y="105" font-size="66" font-weight="700">Judgment Infrastructure</text>
+  <path d="M55 140 H1145" stroke="#cbd5d3" stroke-width="2"/>
+  <g fill="#005fcc" font-size="56" font-weight="700">
+    <text x="55" y="250">YOUR JUDGMENT</text>
+    <text x="55" y="318">GUIDES THE WORK.</text>
   </g>
-  <rect x="108" y="466" width="382" height="56" rx="28" fill="#FFFFFF"/>
-  <text x="134" y="504" fill="#0B1F3A" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800">Claude + Codex agent skills</text>
-</svg>
+  <g font-size="40">
+    <text x="55" y="399">Bring your own context, critique,</text>
+    <text x="55" y="451">and evidence to AI-assisted work.</text>
+  </g>
+  <text x="55" y="536" fill="#005fcc" font-size="35" font-weight="700">SEVEN INDEPENDENT SKILLS</text>
+  <g transform="translate(760 181) scale(1.33)" fill="#005fcc">
+        <g fill="none" stroke="#005fcc" stroke-width="6">
+          <rect x="67" y="24" width="29" height="29" rx="4"/>
+          <rect x="112" y="24" width="29" height="29" rx="4"/>
+          <rect x="157" y="24" width="29" height="29" rx="4"/>
+          <rect x="202" y="24" width="29" height="29" rx="4"/>
+        </g>
+        <rect x="90" y="72" width="29" height="29" rx="4"/>
+        <rect x="135" y="72" width="29" height="29" rx="4"/>
+        <rect x="180" y="72" width="29" height="29" rx="4"/>
+        <path d="m24 170 49-43q9-8 26-8h48q21 0 34 19l-72 2q-5 0-5 5t6 5h70l51-25q13-6 22 7l-49 42q-10 8-23 11l-74 15-36 30z"/>
+      </g></svg>

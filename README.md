@@ -17,11 +17,6 @@ Browse practical use cases: [Product Strategy](https://glichtenthal.github.io/ag
 
 Awesome list: [awesome-judgment-infrastructure](https://github.com/glichtenthal/awesome-judgment-infrastructure)
 
-## Continue development on another Mac
-
-Read [project status](PROJECT_STATUS.md) and the [two-Mac setup and GitHub workflow](docs/two-mac-workflow.md).
-Offline evaluation needs only Python 3.9+ and Git; run `python3 -B scripts/check_offline.py`.
-
 ## Install the four core skills for Codex
 
 The suite installer downloads the pinned stable release of the four core judgment skills into Codex's current user-skills directory:
@@ -34,7 +29,7 @@ bash install.sh --target codex
 
 Use `--dry-run` to preview the installation, `--update` to replace existing copies, or `--skill the-quorum` to install one skill. AI Project Steward installs separately from the four-part judgment suite and is recommended for people who regularly build with AI; install it with `bash install.sh --skill ai-project-steward`. Run `bash install.sh --help` for all options.
 
-For ChatGPT or Claude, import each `.skill` release through the product's Skills settings. The shell installer is for Codex.
+For Claude, import each `.skill` release through the product's Skills settings. The shell installer is for Codex.
 
 For Product Design Director and Production Frontend Engineer alongside Steward, use the separate [product development installation guide](applied-judgment-systems/README.md).
 
@@ -53,7 +48,7 @@ You do not need the full loop every time. Start with the part that matches what 
 
 ### [The Briefing Room](https://github.com/glichtenthal/briefing-room)
 
-![The Briefing Room preview](assets/briefing-room-social-preview.svg)
+![Turn messy context into a clear brief. A margin bracket groups facts, assumptions, and open questions. Claude and Codex.](assets/briefing-room-social-preview.png)
 
 Turn messy context into a brief you can think with.
 
@@ -63,7 +58,7 @@ Turn messy context into a brief you can think with.
 
 ### [Ground Truth](https://github.com/glichtenthal/ground-truth)
 
-![Ground Truth preview](assets/ground-truth-social-preview.svg)
+![Ground Truth. Pressure-test ideas. Find the weakest assumption. See what holds up. Two supports hold a loaded beam while a third shows a fracture. Claude + Codex.](assets/ground-truth-social-preview.png)
 
 Calibrated honesty and anti-sycophancy for plans, decisions, reviews, and ideas.
 
@@ -73,7 +68,7 @@ Calibrated honesty and anti-sycophancy for plans, decisions, reviews, and ideas.
 
 ### [The Quorum](https://github.com/glichtenthal/the-quorum)
 
-![The Quorum preview](assets/quorum-social-preview.svg)
+![The Quorum. Five expert lenses. One calibrated call. Keep dissent visible. Five people sit at a round table. One is turned at a different angle. Claude + Codex.](assets/quorum-social-preview.png)
 
 A five-member expert council that pressure-tests consequential decisions.
 
@@ -83,7 +78,7 @@ A five-member expert council that pressure-tests consequential decisions.
 
 ### [Test Drive](https://github.com/glichtenthal/test-drive)
 
-![Test Drive preview](assets/test-drive-social-preview.svg)
+![Test Drive. Learn before you commit. Design a trial around the evidence that would change your mind. A gauge marks the decision threshold. Claude and Codex.](assets/test-drive-social-preview.png)
 
 Test an idea before you trust it.
 
@@ -110,7 +105,7 @@ Applied Judgment Systems carry human-led judgment into a specific domain or stag
 
 ### [AI Project Steward](https://github.com/glichtenthal/ai-project-steward)
 
-![AI Project Steward preview](assets/ai-project-steward-social-preview.svg)
+![AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Codex and Claude Code.](assets/ai-project-steward-social-preview.png)
 
 **Bring your ideas to life with AI, while your judgment shapes what gets built.**
 
@@ -143,3 +138,8 @@ The three product development skills are MIT-licensed, with copyright notices na
 MIT permits personal and commercial use, modification, and redistribution, including within an employer's teams. Copies or substantial portions must retain the applicable copyright and license notices. MIT does not require prominent creator credit in a product or marketing, and does not require private modifications to be published.
 
 For other skills linked from this catalog, consult the license in the corresponding repository or release. These skill licenses do not establish a blanket license for every catalog page, asset, or external resource.
+
+## Continue development on another Mac
+
+Read [project status](PROJECT_STATUS.md) and the [two-Mac setup and GitHub workflow](docs/two-mac-workflow.md).
+Offline evaluation needs only Python 3.9+ and Git; run `python3 -B scripts/check_offline.py`.
