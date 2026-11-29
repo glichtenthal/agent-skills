@@ -257,6 +257,21 @@ pre {
 .product-example h3 { margin: 0 0 8px; font-size: 1.1rem; }
 .product-example p { margin: 0; max-width: 840px; }
 .product-page footer { margin-top: 32px; color: var(--muted); font-size: .9rem; }
+.specialist-page .specialist-hero {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+  max-width: none;
+}
+.specialist-intro { display: grid; gap: 18px; }
+.specialist-intro > p { margin: 0; max-width: 58ch; font-size: 1.16rem; text-wrap: pretty; }
+.specialist-hero img { display: block; width: min(100%, 520px); height: auto; }
+.specialist-page .release-options > div { display: flex; flex-direction: column; align-items: start; gap: 12px; }
+.specialist-page .release-options :is(h3, p) { margin: 0; }
+.specialist-page .release-options a { margin-top: auto; }
+@media (max-width: 800px) {
+  .specialist-page .specialist-hero { grid-template-columns: minmax(0, 1fr); }
+}
 .product-role, #product-development, #working-together { scroll-margin-top: 24px; }
 @media (max-width: 900px) {
   .product-roles { grid-template-columns: 1fr; }
