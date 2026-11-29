@@ -236,6 +236,7 @@ pre {
 .product-intro p { color: var(--muted); }
 .product-roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .product-role { display: flex; flex-direction: column; gap: 16px; min-width: 0; padding: 26px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+.product-role > img { display: block; width: min(100%, 520px); height: auto; }
 .product-role .role-label { margin: 0; color: var(--brand-deep); font-size: .8rem; font-weight: 600; }
 .product-role h2, .product-role h4 { margin: 0; color: var(--headline-accent); font-size: 1.55rem; font-weight: 600; line-height: 1.2; text-wrap: balance; }
 .product-role p { margin: 0; color: var(--muted); }
