@@ -14,7 +14,7 @@
   <meta property="og:description" content="Portable agent skills that help people organize messy context, pressure-test thinking, deliberate consequential decisions, and test ideas before trusting them.">
   <meta property="og:url" content="https://glichtenthal.github.io/agent-skills/">
   <meta property="og:image" content="https://glichtenthal.github.io/agent-skills/assets/catalog-social-preview.png">
-  <meta property="og:image:alt" content="Judgment Infrastructure for Human-Led AI, featuring The Briefing Room, Ground Truth, The Quorum, and Test Drive.">
+  <meta property="og:image:alt" content="Your judgment guides the work. Bring your own context, critique, and evidence to AI-assisted work. Seven independent skills. An open palm holds seven separate tiles, four above three.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Judgment Infrastructure for Human-Led AI">
   <meta name="twitter:description" content="Portable agent skills that help people organize messy context, pressure-test thinking, deliberate consequential decisions, and test ideas before trusting them.">
@@ -240,7 +240,7 @@
           },
           "license": "https://github.com/glichtenthal/ai-project-steward/blob/main/LICENSE",
           "keywords": "ai skill, codex skill, claude skill, human-led ai, software development, prototyping, automation, decision records",
-          "runtimePlatform": "Claude, ChatGPT, Codex, Replit",
+          "runtimePlatform": "Codex, Claude Code",
           "downloadUrl": "https://github.com/glichtenthal/ai-project-steward/releases/download/v2.1.3/ai-project-steward-2.1.3-codex.zip"
         },
         {
@@ -252,7 +252,7 @@
               "name": "What is judgment infrastructure for human-led AI?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "It is a set of portable agent skills designed to help people organize messy context, pressure-test their thinking, and deliberate consequential decisions while keeping human judgment in control."
+                "text": "It is a set of portable AI skills that help people structure messy information, challenge their own reasoning, and make better decisions without outsourcing human judgment."
               }
             },
             {
@@ -268,15 +268,39 @@
               "name": "What is evidence design?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Evidence design is the practice of identifying what kind of signal would make an idea more or less trustworthy, then creating the smallest useful test to gather that signal."
+                "text": "Evidence design means identifying what kind of signal would make an idea more or less trustworthy, then creating the smallest useful test to gather that signal."
               }
             },
             {
               "@type": "Question",
-              "name": "How do I choose between The Briefing Room, Ground Truth, The Quorum, and Test Drive?",
+              "name": "When should I use The Briefing Room, Ground Truth, The Quorum, or Test Drive?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Use The Briefing Room to structure messy context, Ground Truth to challenge a plan or claim, The Quorum to deliberate a consequential decision with multiple lenses, and Test Drive to turn an idea, claim, or decision into a small evidence-seeking trial."
+                "text": "Use The Briefing Room when the context is messy, Ground Truth when you want honest critique on a plan or claim, The Quorum when you need multiple expert lenses on a consequential decision, and Test Drive when you need evidence before committing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When would I use AI Project Steward?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use AI Project Steward when a choice will change what you build. For example, should the first version draft a customer message for review or send it automatically? Steward helps you weigh the trade-offs, record your choice, and check that the finished feature behaves the way you intended."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which decisions stay with me when I use Steward?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You decide the scope and what needs your approval. For a feature that sends messages, you might approve building and testing a draft while reserving the decision to contact real customers. Steward records that boundary so the next session can pick up where you left off."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need the design and engineering skills to use Steward?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can use Steward on its own. Add Product Design Director when you need to define the experience, or Production Frontend Engineer when you need to implement and test an interface. See how the three roles work together."
               }
             },
             {
@@ -284,7 +308,7 @@
               "name": "How do I install these skills in Codex or Claude?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Install the skills you need using the linked repositories and release packages. The four core judgment skills can be installed individually or as a suite. AI Project Steward, Product Design Director, and Production Frontend Engineer each work independently; install all three if you want the combined product development workflow."
+                "text": "For the four judgment skills, choose your skill and platform. For AI Project Steward, Product Design Director, or Production Frontend Engineer, choose the Claude or Codex download in the product development installation guide. Steward 2.1.3 is verified in Claude Code. Testing in Claude Chat and Cowork is pending."
               }
             }
           ]
@@ -318,7 +342,6 @@
       margin: 0;
       background: var(--page);
       color: var(--ink);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.5;
       overflow-x: hidden;
     }
@@ -355,6 +378,17 @@
       color: var(--muted);
       font-size: 1.16rem;
       max-width: 660px;
+    }
+
+    header .hero-thesis {
+      font-size: 1rem;
+      max-width: 700px;
+    }
+
+    .thesis-link {
+      display: block;
+      width: fit-content;
+      margin-top: .5rem;
     }
 
     .grid {
@@ -470,7 +504,7 @@
 
     .faq {
       display: grid;
-      gap: 18px;
+      gap: 0;
       margin-top: 34px;
     }
 
@@ -553,21 +587,29 @@
       font-size: 1.8rem;
     }
 
-    .faq-item {
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--white);
-      padding: 20px 22px;
+    .faq > h2 { margin-bottom: 12px; }
+    .faq .faq-item {
+      border: 0;
+      border-bottom: 1px solid var(--line);
+      border-radius: 0;
+      background: transparent;
     }
-
-    .faq-item h3 {
-      margin: 0 0 8px;
+    .faq-item summary {
+      padding: 14px 4px;
+      cursor: pointer;
       font-size: 1.06rem;
-      line-height: 1.2;
+      font-weight: 600;
+      line-height: 1.4;
     }
-
+    .faq-item summary::marker { color: var(--headline-accent); }
+    .faq-item summary:focus-visible {
+      outline: 2px solid var(--headline-accent);
+      outline-offset: -2px;
+    }
     .faq-item p {
       margin: 0;
+      padding: 0 4px 16px;
+      max-width: 72ch;
       color: var(--muted);
     }
 
@@ -609,236 +651,351 @@
         margin-right: 0;
       }
     }
+    .needs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .route.need {
+      --fam: #005fcc;
+      display: grid;
+      align-content: start;
+      gap: 6px;
+      border-top: 4px solid var(--fam);
+    }
+
+    .route.need-build { --fam: #2f6f5e; }
+
+    .need p { text-wrap: balance; }
+
+    .path {
+      --fam: var(--headline-accent);
+      --fam-soft: #eaf2fd;
+      margin-top: 12px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fffdf8;
+    }
+
+    .path summary {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      column-gap: 18px;
+      row-gap: 4px;
+      padding: 22px 24px;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .path summary::-webkit-details-marker { display: none; }
+
+    .path summary:hover { background: var(--fam-soft); }
+
+    .path .skill-art { display: block; width: 100%; height: auto; }
+
+    .path .skill-output-card h3 {
+      color: var(--fam);
+      font-size: clamp(1.35rem, 2vw, 1.55rem);
+      font-weight: 700;
+      line-height: 1.18;
+    }
+
+    .path .skill-output-card h3 + p {
+      margin-top: -6px;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .path summary:focus-visible {
+      outline: 3px solid #005fcc;
+      outline-offset: -3px;
+    }
+
+    .path-title {
+      grid-column: 1;
+      color: var(--fam);
+      font-size: 1.5rem;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    .path-desc {
+      grid-column: 1;
+      max-width: 680px;
+      color: var(--muted);
+      text-wrap: balance;
+    }
+
+    .path-cue {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      align-self: center;
+      width: 34px;
+      height: 34px;
+      border: 1.5px solid var(--fam);
+      border-radius: 50%;
+      background:
+        linear-gradient(var(--fam), var(--fam)) center / 14px 2px no-repeat,
+        linear-gradient(var(--fam), var(--fam)) center / 2px 14px no-repeat;
+    }
+
+    .path[open] .path-cue {
+      background: linear-gradient(var(--fam), var(--fam)) center / 14px 2px no-repeat;
+    }
+
+    .path-body {
+      display: grid;
+      gap: 18px;
+      padding: 4px 24px 26px;
+    }
+
+    .path-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+
+    .path-links a { font-size: .92rem; }
+
+    .path-note {
+      margin: 0;
+      color: var(--muted);
+      font-size: .93rem;
+    }
+
+    .build-skill-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .build-skill-grid .skill-output-card { padding: 20px; }
+
+    .build-skill-grid .output-preview__row {
+      grid-template-columns: minmax(4.5rem, .7fr) minmax(0, 1.3fr);
+    }
+
+    @media (max-width: 900px) {
+      .build-skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 760px) {
+      .path summary { padding: 18px 16px; }
+      .path-body { padding: 4px 16px 22px; }
+      .path-title { font-size: 1.3rem; }
+      .build-skill-grid { grid-template-columns: 1fr; }
+    }
   </style>
-  <link rel="stylesheet" href="assets/judgment-infrastructure.css?v=20260919-balanced-copy">
+  <link rel="stylesheet" href="assets/judgment-infrastructure.css?v=20261129-intro">
 </head>
 <body class="catalog-hub">
   <main>
     <header>
-      <p class="eyebrow">Portable judgment infrastructure</p>
       <h1>Judgment Infrastructure for <span class="no-wrap">Human-Led AI</span></h1>
-      <p>Portable agent skills that help people keep context, critique, trade-offs, and evidence visible while working with AI.</p>
-      <p class="mechanism">Make the context legible. Challenge the thinking. Deliberate consequential choices. Create evidence before commitment.</p>
-      <div class="actions">
-        <a class="button primary" href="start-here/">Start here</a>
-        <a class="button secondary" href="judgment-infrastructure/">Browse the four core skills</a>
-        <a class="button secondary" href="use-cases/">Use cases</a>
-        <a class="button secondary" href="demo/">See a full demo</a>
-        <a class="button secondary" href="manifesto/">Read the thesis</a>
+      <p>Portable AI skills that help people organize context, pressure-test ideas, weigh decisions, and test before committing.</p>
+      <div>
+        <p class="hero-thesis"><span class="thesis-opening">AI can help people explore more possibilities.</span><br>
+          Judgment infrastructure helps make sense of them—bringing context, critique, trade-offs, and evidence into view so people can make considered choices and shape what happens next.</p>
+        <a class="thesis-link" href="manifesto/">Read the full thesis</a>
       </div>
     </header>
 
     <section class="start" aria-labelledby="start-heading">
-      <h2 id="start-heading">Start Here</h2>
-      <div class="start-grid">
-        <article class="route">
-          <strong>Messy context?</strong>
-          <p>Use <a href="briefing-room/">The Briefing Room</a> to turn notes, transcripts, research, and fragments into a brief.</p>
-        </article>
-        <article class="route">
-          <strong>A claim or plan?</strong>
-          <p>Use <a href="ground-truth/">Ground Truth</a> to pressure-test the thinking before you act on it.</p>
-        </article>
-        <article class="route">
-          <strong>A consequential decision?</strong>
-          <p>Use <a href="the-quorum/">The Quorum</a> to deliberate trade-offs through multiple expert lenses.</p>
-        </article>
-        <article class="route">
-          <strong>An idea, claim, or decision?</strong>
-          <p>Use <a href="test-drive/">Test Drive</a> to turn it into the smallest credible test.</p>
-        </article>
-      </div>
+      <h2 id="start-heading">Two independent paths</h2>
+      <p class="workflow-intro">Open a path to compare skills, or <a href="start-here/#first-use">match your task to a judgment skill</a>.</p>
     </section>
 
-    <section class="workflow" aria-labelledby="workflow-heading">
-      <p class="eyebrow">A repeatable operating flow</p>
-      <h2 id="workflow-heading">The Judgment Loop</h2>
-      <p class="workflow-intro">You do not need the full loop every time. Start with the part that matches what you have, then carry accepted context into the next judgment move.</p>
-      <div class="workflow-track">
-        <article class="step">
-          <strong>Mess</strong>
-          <span>raw context, uncertainty, fragments</span>
-        </article>
-        <article class="step">
-          <strong>Brief</strong>
-          <span>The Briefing Room makes it legible</span>
-        </article>
-        <article class="step">
-          <strong>Critique</strong>
-          <span>Ground Truth challenges the thinking</span>
-        </article>
-        <article class="step">
-          <strong>Deliberate</strong>
-          <span>The Quorum surfaces trade-offs</span>
-        </article>
-        <article class="step">
-          <strong>Test</strong>
-          <span>Test Drive creates evidence</span>
-        </article>
+    <details class="path path-judgment" id="judgment-path" name="catalog-path">
+      <summary>
+        <span class="path-title">Think and decide</span>
+        <span class="path-desc">Make sense of context, challenge ideas, weigh trade-offs, or test before committing. Start with any one of the four skills.</span>
+        <span class="path-cue" aria-hidden="true"></span>
+      </summary>
+      <div class="path-body">
+        <section class="skill-output-grid" aria-label="Choose a judgment skill">
+          <article class="skill-output-card">
+            <img class="skill-art" src="assets/briefing-room-social-preview.png" width="1200" height="630" alt="Turn messy context into a clear brief. Separate facts from assumptions. Claude and Codex.">
+            <h3>The Briefing Room</h3>
+            <p>Bring together notes, interviews, and reports to see what’s clear and what still needs an answer.</p>
+            <figure class="output-preview">
+              <figcaption>Example brief structure</figcaption>
+              <dl class="output-preview__rows">
+                <div class="output-preview__row"><dt>Facts</dt><dd>What the sources directly support</dd></div>
+                <div class="output-preview__row"><dt>Assumptions</dt><dd>What interpretations depend on</dd></div>
+                <div class="output-preview__row"><dt>Tensions</dt><dd>Where accounts or evidence differ</dd></div>
+                <div class="output-preview__row"><dt>Open question</dt><dd>What would clarify the next move</dd></div>
+              </dl>
+            </figure>
+            <div class="actions"><a class="button secondary" href="briefing-room/">Explore The Briefing Room</a></div>
+          </article>
+
+          <article class="skill-output-card">
+            <img class="skill-art" src="assets/ground-truth-social-preview.png" width="1200" height="630" alt="Pressure-test ideas. Find the weakest assumption. See what holds up. Claude and Codex.">
+            <h3>Ground Truth</h3>
+            <p>Get an honest second read on a plan that sounds convincing.</p>
+            <figure class="output-preview">
+              <figcaption>Example critique structure</figcaption>
+              <dl class="output-preview__rows">
+                <div class="output-preview__row"><dt>Assumption</dt><dd>What must be true for the plan to work</dd></div>
+                <div class="output-preview__row"><dt>Counterpoint</dt><dd>The strongest alternative explanation</dd></div>
+                <div class="output-preview__row"><dt>Evidence gap</dt><dd>What is not established yet</dd></div>
+                <div class="output-preview__row"><dt>Next step</dt><dd>What to check before committing</dd></div>
+              </dl>
+            </figure>
+            <div class="actions"><a class="button secondary" href="ground-truth/">Explore Ground Truth</a></div>
+          </article>
+
+          <article class="skill-output-card">
+            <img class="skill-art" src="assets/quorum-social-preview.png" width="1200" height="630" alt="Five expert lenses. One calibrated call. Keep dissent visible. Claude and Codex.">
+            <h3>The Quorum</h3>
+            <p>Weigh a decision where reasonable people disagree about what matters most.</p>
+            <figure class="output-preview">
+              <figcaption>Five independent lenses, then a synthesis</figcaption>
+              <ul class="output-preview__lenses" aria-label="Analyst, skeptic, operator, strategist, and reframer">
+                <li>Analyst</li><li>Skeptic</li><li>Operator</li><li>Strategist</li><li>Reframer</li>
+              </ul>
+              <dl class="output-preview__rows">
+                <div class="output-preview__row"><dt>Alignment</dt><dd>Where perspectives agree</dd></div>
+                <div class="output-preview__row"><dt>Dissent</dt><dd>What remains unresolved</dd></div>
+                <div class="output-preview__row"><dt>Synthesis</dt><dd>A calibrated call with confidence</dd></div>
+              </dl>
+            </figure>
+            <div class="actions"><a class="button secondary" href="the-quorum/">Explore The Quorum</a></div>
+          </article>
+
+          <article class="skill-output-card">
+            <img class="skill-art" src="assets/test-drive-social-preview.png" width="1200" height="630" alt="Learn before you commit. Design a trial around the evidence that would change your mind. Claude and Codex.">
+            <h3>Test Drive</h3>
+            <p>Use it when your decision hinges on something you can try or measure.</p>
+            <figure class="output-preview">
+              <figcaption>Example evidence plan</figcaption>
+              <ol class="output-preview__steps">
+                <li><strong>Question</strong><span>What is uncertain?</span></li>
+                <li><strong>Test</strong><span>Smallest useful trial</span></li>
+                <li><strong>Signals</strong><span>Support or weaken</span></li>
+                <li><strong>Decision</strong><span>What changes next?</span></li>
+              </ol>
+            </figure>
+            <div class="actions"><a class="button secondary" href="test-drive/">Explore Test Drive</a></div>
+          </article>
+        </section>
+
+        <p class="path-note">Each skill works on its own. <a href="demo/">See one scenario through the workflow</a> or <a href="use-cases/">browse by situation</a>.</p>
+        <nav class="path-links" aria-label="More ways to explore judgment skills">
+          <a href="start-here/">Start with the guide</a>
+          <a href="judgment-infrastructure/">Compare and install skills</a>
+        </nav>
       </div>
-      <div class="actions">
-        <a class="button secondary" href="start-here/">Use the guided workflow</a>
-        <a class="button secondary" href="demo/">Open the flagship demo</a>
+    </details>
+
+    <details class="path path-build" id="product-development" name="catalog-path">
+      <summary>
+        <span class="path-title">Build with AI</span>
+        <span class="path-desc">Shape what gets built, design the experience, and implement it with checks. Three skills you can use alone or together.</span>
+        <span class="path-cue" aria-hidden="true"></span>
+      </summary>
+      <div class="path-body">
+        <section class="build-skill-grid" aria-label="Choose a product development skill">
+          <article class="skill-output-card">
+            <img class="skill-art" src="assets/ai-project-steward-social-preview.png" width="1200" height="630" alt="Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Codex and Claude Code.">
+            <h3>AI Project Steward</h3>
+            <p>Keep scope, approvals, and verification visible.</p>
+            <figure class="output-preview">
+              <figcaption>What stays clear</figcaption>
+              <dl class="output-preview__rows">
+                <div class="output-preview__row"><dt>Goal</dt><dd>What the build should achieve</dd></div>
+                <div class="output-preview__row"><dt>Decision</dt><dd>What a person approved</dd></div>
+                <div class="output-preview__row"><dt>Check</dt><dd>Whether the result meets the goal</dd></div>
+              </dl>
+            </figure>
+            <div class="actions"><a class="button secondary" href="ai-project-steward/">Explore Steward</a></div>
+          </article>
+          <article class="skill-output-card">
+            <img class="skill-art" src="assets/product-design-director-social-preview.png" width="1200" height="630" alt="Design the experience. Shape how the product flows, looks, and feels to use. Codex.">
+            <h3>Product Design Director</h3>
+            <p>Turn design decisions into a spec the team can build from.</p>
+            <figure class="output-preview">
+              <figcaption>What gets defined</figcaption>
+              <dl class="output-preview__rows">
+                <div class="output-preview__row"><dt>Flow</dt><dd>How people move through the task</dd></div>
+                <div class="output-preview__row"><dt>States</dt><dd>What happens across conditions</dd></div>
+                <div class="output-preview__row"><dt>Review</dt><dd>Whether the interface works as intended</dd></div>
+              </dl>
+            </figure>
+            <div class="actions"><a class="button secondary" href="product-development/#director">Explore Product Design</a></div>
+          </article>
+          <article class="skill-output-card">
+            <img class="skill-art" src="assets/production-frontend-engineer-social-preview.png" width="1200" height="630" alt="Build the interface. Test the layout. Check the interactions. Codex.">
+            <h3>Production Frontend Engineer</h3>
+            <p>Check the implementation against the approved design.</p>
+            <figure class="output-preview">
+              <figcaption>What gets checked</figcaption>
+              <dl class="output-preview__rows">
+                <div class="output-preview__row"><dt>Interface</dt><dd>Responsive, accessible implementation</dd></div>
+                <div class="output-preview__row"><dt>Behavior</dt><dd>Loading, empty, and error states</dd></div>
+                <div class="output-preview__row"><dt>Readiness</dt><dd>Visual and technical checks</dd></div>
+              </dl>
+            </figure>
+            <div class="actions"><a class="button secondary" href="product-development/#engineer">Explore Frontend Engineering</a></div>
+          </article>
+        </section>
+        <p class="path-note">Use a skill independently or combine roles when the work calls for it. <a href="product-development/">See the example handoff and installation guide</a>.</p>
       </div>
-      <p class="workflow-intro"><strong>Ready to build?</strong> Explore the <a href="#product-development">product development skills</a> for project stewardship, product design, and frontend implementation. Use each independently or combine them as needed.</p>
-    </section>
-
-    <section class="start" aria-labelledby="use-cases-heading">
-      <h2 id="use-cases-heading">Use Cases</h2>
-      <div class="start-grid">
-        <article class="route">
-          <strong>Product strategy</strong>
-          <p>Use the loop for customer feedback, roadmap bets, positioning, and prioritization. <a href="use-cases/product-strategy/">Open use case</a>.</p>
-        </article>
-        <article class="route">
-          <strong>Founder decisions</strong>
-          <p>Pressure-test pivots, senior hires, fundraising narratives, and strategic bets. <a href="use-cases/founder-decisions/">Open use case</a>.</p>
-        </article>
-        <article class="route">
-          <strong>Research synthesis</strong>
-          <p>Turn papers, interviews, notes, and evidence dumps into structured judgment. <a href="use-cases/research-synthesis/">Open use case</a>.</p>
-        </article>
-        <article class="route">
-          <strong>Career decisions</strong>
-          <p>Clarify offers, role changes, trade-offs, and small experiments without outsourcing judgment. <a href="use-cases/career-decisions/">Open use case</a>.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="grid" aria-label="Agent skills">
-      <article class="skill briefing">
-        <img src="assets/briefing-room-social-preview.svg?v=20260903" alt="The Briefing Room social preview">
-        <div class="body">
-          <div class="meta">
-            <span class="tag compatibility">Works with Claude + Codex</span>
-            <span class="tag">Sensemaking</span>
-          </div>
-          <h2>The Briefing Room</h2>
-          <p>Turn messy context into a brief you can think with.</p>
-          <div class="actions">
-            <a class="button secondary" href="briefing-room/">Learn more</a>
-            <a class="button primary" href="https://github.com/glichtenthal/briefing-room/releases/download/v1.2.1/briefing-room.skill">Install skill</a>
-            <a class="button secondary" href="https://github.com/glichtenthal/briefing-room">View repo</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="skill ground">
-        <img src="assets/ground-truth-social-preview.svg?v=20260903" alt="Ground Truth social preview">
-        <div class="body">
-          <div class="meta">
-            <span class="tag compatibility">Works with Claude + Codex</span>
-            <span class="tag">Critical thinking</span>
-          </div>
-          <h2>Ground Truth</h2>
-          <p>Calibrated honesty and anti-sycophancy for plans, decisions, reviews, and ideas.</p>
-          <div class="actions">
-            <a class="button secondary" href="ground-truth/">Learn more</a>
-            <a class="button primary" href="https://github.com/glichtenthal/ground-truth/releases/download/v1.2/ground-truth.skill">Install skill</a>
-            <a class="button secondary" href="https://github.com/glichtenthal/ground-truth">View repo</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="skill quorum">
-        <img src="assets/quorum-social-preview.svg?v=20260903" alt="The Quorum social preview">
-        <div class="body">
-          <div class="meta">
-            <span class="tag compatibility">Works with Claude + Codex</span>
-            <span class="tag">Decision support</span>
-          </div>
-          <h2>The Quorum</h2>
-          <p>A five-member expert council that pressure-tests consequential decisions.</p>
-          <div class="actions">
-            <a class="button secondary" href="the-quorum/">Learn more</a>
-            <a class="button primary" href="https://github.com/glichtenthal/the-quorum/releases/download/v1.4.1/the-quorum.skill">Install skill</a>
-            <a class="button secondary" href="https://github.com/glichtenthal/the-quorum">View repo</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="skill test">
-        <img src="assets/test-drive-social-preview.svg?v=20260903" alt="Test Drive social preview">
-        <div class="body">
-          <div class="meta">
-            <span class="tag compatibility">Works with Claude + Codex</span>
-            <span class="tag">Evidence design</span>
-          </div>
-          <h2>Test Drive</h2>
-          <p>Test an idea, claim, or decision before trusting it.</p>
-          <div class="actions">
-            <a class="button secondary" href="test-drive/">Learn more</a>
-            <a class="button primary" href="https://github.com/glichtenthal/test-drive/releases/download/v1.6.1/test-drive.skill">Install skill</a>
-            <a class="button secondary" href="https://github.com/glichtenthal/test-drive">View repo</a>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="start applied" aria-labelledby="applied-heading">
-      <h2 id="applied-heading">Applied Judgment Systems</h2>
-      <p class="workflow-intro">These skills and applications bring human-led judgment into a specific kind of work.</p>
-      <div class="product-intro" id="product-development">
-        <h3>Product development</h3>
-        <p>Use any of these three skills on its own, or combine them for a coordinated build. Choose the roles your task needs.</p>
-      </div>
-      <div class="product-roles">
-        <article class="product-role steward">
-          <p class="role-label">Project stewardship</p>
-          <h4>AI Project Steward</h4>
-          <p>Bring your ideas to life with AI, while your judgment shapes what gets built. Navigate technical tradeoffs, preserve decisions, and check the result.</p>
-
-          <a href="product-development/#steward" aria-label="Explore AI Project Steward">Explore the skill <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="product-role director">
-          <p class="role-label">Product & design</p>
-          <h4>Product Design Director</h4>
-          <p>Define the product experience, workflows, interaction design, and visual direction. Critique the rendered result.</p>
-
-          <a href="product-development/#director" aria-label="Explore Product Design Director">Explore the skill <span aria-hidden="true">→</span></a>
-        </article>
-        <article class="product-role engineer">
-          <p class="role-label">Frontend engineering</p>
-          <h4>Production Frontend Engineer</h4>
-          <p>Implement the interface and check its behavior, visual fidelity, and technical readiness.</p>
-
-          <a href="product-development/#engineer" aria-label="Explore Production Frontend Engineer">Explore the skill <span aria-hidden="true">→</span></a>
-        </article>
-      </div>
-      <div class="actions">
-        <a class="button primary" href="product-development/">Explore product development</a>
-        <a class="button secondary" href="https://github.com/glichtenthal/agent-skills/tree/main/applied-judgment-systems">Installation instructions</a>
-      </div>
-      <p class="workflow-intro">Steward also supports automations, integrations, and other technical builds. Each skill works independently; using them together does not require separate agents.</p>
-    </section>
+    </details>
 
     <section class="faq" aria-labelledby="faq-heading">
       <h2 id="faq-heading">Frequently Asked Questions</h2>
-      <article class="faq-item">
-        <h3>What is judgment infrastructure for human-led AI?</h3>
+      <details class="faq-item">
+        <summary>What is judgment infrastructure for human-led AI?</summary>
         <p>It is a set of portable AI skills that help people structure messy information, challenge their own reasoning, and make better decisions without outsourcing human judgment.</p>
-      </article>
-      <article class="faq-item">
-        <h3>What is an agent skill?</h3>
+      </details>
+      <details class="faq-item">
+        <summary>What is an agent skill?</summary>
         <p>An agent skill is a portable set of instructions, examples, and metadata that helps an AI agent perform a specialized workflow more reliably than a one-off prompt.</p>
-      </article>
-      <article class="faq-item">
-        <h3>What is evidence design?</h3>
+      </details>
+      <details class="faq-item">
+        <summary>What is evidence design?</summary>
         <p>Evidence design means identifying what kind of signal would make an idea more or less trustworthy, then creating the smallest useful test to gather that signal.</p>
-      </article>
-      <article class="faq-item">
-        <h3>When should I use The Briefing Room, Ground Truth, The Quorum, or Test Drive?</h3>
+      </details>
+      <details class="faq-item">
+        <summary>When should I use The Briefing Room, Ground Truth, The Quorum, or Test Drive?</summary>
         <p>Use The Briefing Room when the context is messy, Ground Truth when you want honest critique on a plan or claim, The Quorum when you need multiple expert lenses on a consequential decision, and Test Drive when you need evidence before committing.</p>
-      </article>
-      <article class="faq-item">
-        <h3>How do I install these skills in Codex or Claude?</h3>
-        <p>Install the skills you need using the linked repositories and release packages. The four core judgment skills can be installed individually or as a suite. AI Project Steward, Product Design Director, and Production Frontend Engineer each work independently; install all three if you want the combined product development workflow.</p>
-      </article>
+      </details>
+      <details class="faq-item">
+        <summary>When would I use AI Project Steward?</summary>
+        <p>Use <a href="ai-project-steward/">AI Project Steward</a> when a choice will change what you build. For example, should the first version draft a customer message for review or send it automatically? Steward helps you weigh the trade-offs, record your choice, and check that the finished feature behaves the way you intended.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Which decisions stay with me when I use Steward?</summary>
+        <p>You decide the scope and what needs your approval. For a feature that sends messages, you might approve building and testing a draft while reserving the decision to contact real customers. Steward records that boundary so the next session can pick up where you left off.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do I need the design and engineering skills to use Steward?</summary>
+        <p>You can use Steward on its own. Add Product Design Director when you need to define the experience, or Production Frontend Engineer when you need to implement and test an interface. <a href="product-development/#working-together">See how the three roles work together</a>.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I install these skills in Codex or Claude?</summary>
+        <p>For the four judgment skills, <a href="judgment-infrastructure/">choose your skill and platform</a>. For AI Project Steward, Product Design Director, or Production Frontend Engineer, choose the Claude or Codex download in the <a href="product-development/#install-heading">product development installation guide</a>. Steward 2.1.3 is verified in Claude Code. Testing in Claude Chat and Cowork is pending.</p>
+      </details>
     </section>
 
     <footer>
-      Designed for skills that explain what they do, when to use them, and where to install them.
+      <a href="releases/">Skill downloads and release map</a> · <a href="https://github.com/glichtenthal">Greg Lichtenthal on GitHub</a>
     </footer>
   </main>
+  <script>
+    (function () {
+      function openForHash() {
+        var target = document.getElementById(location.hash.slice(1));
+        var path = target && target.closest("details.path");
+        if (path) { path.open = true; target.scrollIntoView(); }
+      }
+      window.addEventListener("hashchange", openForHash);
+      openForHash();
+    })();
+  </script>
 </body>
 </html>

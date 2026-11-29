@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Judgment Infrastructure for Human-Led AI | Manifesto</title>
-  <meta name="description" content="A short thesis on building AI skills that strengthen human agency, judgment, and creativity instead of replacing them.">
+  <meta name="description" content="A thesis on how portable AI skills help people bring context, critique, trade-offs, and evidence into AI-assisted work.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://glichtenthal.github.io/agent-skills/manifesto/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Judgment Infrastructure for Human-Led AI">
   <meta property="og:title" content="Judgment Infrastructure for Human-Led AI">
-  <meta property="og:description" content="AI should strengthen human agency, not quietly replace judgment.">
+  <meta property="og:description" content="AI can help people explore more possibilities. Judgment infrastructure helps people make considered choices and shape what happens next.">
   <meta property="og:url" content="https://glichtenthal.github.io/agent-skills/manifesto/">
   <meta property="og:image" content="https://glichtenthal.github.io/agent-skills/assets/catalog-social-preview.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Judgment Infrastructure for Human-Led AI">
-  <meta name="twitter:description" content="A short thesis on building AI skills that strengthen human judgment and agency.">
+  <meta name="twitter:description" content="A thesis on how portable AI skills help people bring context, critique, trade-offs, and evidence into AI-assisted work.">
   <meta name="twitter:image" content="https://glichtenthal.github.io/agent-skills/assets/catalog-social-preview.png">
   <script type="application/ld+json">
     {
@@ -23,7 +23,7 @@
       "@type": "Article",
       "@id": "https://glichtenthal.github.io/agent-skills/manifesto/#article",
       "headline": "Judgment Infrastructure for Human-Led AI",
-      "description": "A short thesis on building AI skills that strengthen human agency, judgment, and creativity instead of replacing them.",
+      "description": "A thesis on how portable AI skills help people bring context, critique, trade-offs, and evidence into AI-assisted work.",
       "url": "https://glichtenthal.github.io/agent-skills/manifesto/",
       "datePublished": "2026-06-16",
       "dateModified": "2026-06-16",
@@ -40,21 +40,9 @@
     }
   </script>
   <style>
-    :root {
-      color-scheme: light;
-      --page: #f6f8fb;
-      --ink: #102033;
-      --muted: #526070;
-      --line: #d9e1ea;
-      --panel: #ffffff;
-      --accent: #0f4c81;
-    }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: var(--page);
-      color: var(--ink);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.65;
     }
     main {
@@ -62,82 +50,145 @@
       margin: 0 auto;
       padding: 56px 0 72px;
     }
-    a { color: inherit; }
-    .crumb {
-      color: var(--muted);
-      font-weight: 800;
-      text-decoration: none;
-    }
     h1 {
-      margin: 28px 0 16px;
+      margin: 28px 0 20px;
       font-size: clamp(1.95rem, 3.9vw, 3.6rem);
       line-height: 1;
       letter-spacing: 0;
     }
     p {
-      margin: 0 0 18px;
+      max-width: 68ch;
+      margin: 0;
       color: var(--muted);
       font-size: 1.08rem;
+      line-height: 1.65;
     }
     .lead {
       color: var(--ink);
-      font-size: 1.25rem;
+      max-width: 70ch;
+      margin-bottom: 42px;
+      font-size: clamp(1.35rem, 2.2vw, 1.65rem);
+      font-weight: 600;
+      line-height: 1.38;
     }
-    .callout {
-      border-left: 4px solid var(--accent);
-      background: var(--panel);
-      padding: 20px 22px;
-      margin: 28px 0;
-      border-radius: 0 8px 8px 0;
-    }
-    .routes {
+    .manifesto-section {
       display: grid;
-      gap: 12px;
-      margin-top: 30px;
+      gap: 16px;
+      margin-top: 42px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
     }
-    .route {
+    .manifesto-section h2 {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.55rem;
+      line-height: 1.2;
+      text-wrap: balance;
+    }
+    .definition {
+      padding: 22px 24px;
       border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--panel);
-      padding: 18px 20px;
+      border-radius: 10px;
+      background: var(--surface-soft);
     }
-    .route strong {
-      display: block;
-      margin-bottom: 4px;
+    .definition p {
+      color: var(--ink);
+      font-size: 1.08rem;
+      line-height: 1.5;
+    }
+    .capability-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 32px;
+      margin: 4px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .capability-list li {
+      display: grid;
+      align-content: start;
+      gap: 7px;
+      padding: 18px 0 16px;
+      border-top: 1px solid var(--line);
+    }
+    .capability-list h3 {
+      margin: 0;
+      font-size: 1.12rem;
+      line-height: 1.25;
+    }
+    .capability-list p {
+      max-width: 38ch;
+      font-size: 1rem;
+    }
+    .manifesto-goal h2 { color: var(--headline-accent); }
+    .manifesto-goal p {
+      color: var(--ink);
+      font-size: 1.22rem;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+    @media (max-width: 640px) {
+      main {
+        width: calc(100% - 36px);
+        padding-top: 36px;
+      }
+      .lead {
+        margin-bottom: 34px;
+        font-size: 1.35rem;
+      }
+      .manifesto-section {
+        margin-top: 34px;
+        padding-top: 22px;
+      }
+      .capability-list {
+        grid-template-columns: 1fr;
+      }
+      .definition {
+        padding: 18px;
+      }
     }
   </style>
-  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20260903-label-scale">
+  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20261129-intro">
 </head>
 <body>
   <main>
     <a class="crumb" href="../">Back to catalog</a>
-    <p class="eyebrow">The operating thesis</p>
     <h1>Judgment Infrastructure for Human-Led AI</h1>
-    <p class="lead">AI should help people think better, not quietly train them to outsource judgment.</p>
-    <p>The most useful agent workflows do not start with a perfect prompt. They start with context, uncertainty, disagreement, stakes, and a person trying to make sense of what matters.</p>
-    <p>That is the layer I am building for: portable skills that help people organize the mess, pressure-test the thinking, deliberate consequential decisions, and test ideas, claims, and decisions before trusting them without surrendering agency to the tool.</p>
-    <div class="callout">
-      <p>Judgment infrastructure means the AI is not the decision-maker. It is the scaffold around better human judgment: clearer inputs, sharper critique, more visible trade-offs, better questions, and smaller evidence-seeking actions.</p>
-    </div>
-    <p>The Briefing Room turns scattered context into a brief a human can think with. Ground Truth challenges the claim, plan, or draft instead of validating it too easily. The Quorum brings multiple expert lenses to decisions where smart people could reasonably disagree. Test Drive turns ideas, claims, and decisions into small trials that create evidence before commitment.</p>
-    <p>The goal is not faster content for its own sake. The goal is more capable people: clearer, more creative, more honest, and more agentic in their own thinking.</p>
-    <section class="routes" aria-label="Skill routes">
-      <article class="route">
-        <strong>Have messy context?</strong>
-        <a href="../briefing-room/">Start with The Briefing Room.</a>
-      </article>
-      <article class="route">
-        <strong>Have a claim, plan, or draft?</strong>
-        <a href="../ground-truth/">Use Ground Truth.</a>
-      </article>
-      <article class="route">
-        <strong>Have a consequential decision?</strong>
-        <a href="../the-quorum/">Convene The Quorum.</a>
-      </article>
-      <article class="route">
-        <strong>Have an idea, claim, or decision?</strong>
-        <a href="../test-drive/">Try it with Test Drive.</a>
-      </article>
+    <p class="lead"><span class="thesis-opening">AI can help people explore more possibilities.</span><br>
+      Judgment infrastructure helps make sense of them—bringing context, critique, trade-offs, and evidence into view so people can make considered choices and shape what happens next.</p>
+    <section class="manifesto-section" aria-labelledby="context-heading">
+      <h2 id="context-heading">Why judgment matters</h2>
+      <p>The most useful agent workflows do not start with a perfect prompt. They start with context, uncertainty, disagreement, stakes, and a person trying to make sense of what matters.</p>
+    </section>
+    <section class="manifesto-section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">What it looks like in practice</h2>
+      <div class="definition">
+        <p><strong>Judgment infrastructure</strong> is a practical layer of portable skills that brings context, critical review, trade-offs, questions, and evidence into AI-assisted work.</p>
+      </div>
+      <p>Each skill stands alone; choose the one that fits the work in front of you.</p>
+      <ul class="capability-list">
+        <li>
+          <h3><a href="../briefing-room/">The Briefing Room</a></h3>
+          <p>Turns scattered context into a brief you can think with.</p>
+        </li>
+        <li>
+          <h3><a href="../ground-truth/">Ground Truth</a></h3>
+          <p>Pressure-tests claims, plans, and drafts to surface assumptions and sharpen next steps.</p>
+        </li>
+        <li>
+          <h3><a href="../the-quorum/">The Quorum</a></h3>
+          <p>Brings multiple expert lenses to decisions where reasonable people may disagree.</p>
+        </li>
+        <li>
+          <h3><a href="../test-drive/">Test Drive</a></h3>
+          <p>Turns ideas, claims, and decisions into small trials that gather evidence before commitment.</p>
+        </li>
+      </ul>
+    </section>
+    <section class="manifesto-section manifesto-goal" aria-labelledby="goal-heading">
+      <h2 id="goal-heading">The goal</h2>
+      <p>More capable people: clearer in their thinking, more creative in their work, and better equipped to choose what happens next.</p>
+      <p><a href="../demo/">See how a team weighs an onboarding rebuild</a></p>
     </section>
   </main>
 </body>

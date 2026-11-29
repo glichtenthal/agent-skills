@@ -8,18 +8,20 @@
   <link rel="canonical" href="https://glichtenthal.github.io/agent-skills/product-development/">
   <meta property="og:title" content="Product Development Skills | Greg Lichtenthal">
   <meta property="og:description" content="Three independent skills for project stewardship, product design, and frontend implementation. Combine them when the work calls for it.">
+  <meta property="og:image" content="https://glichtenthal.github.io/agent-skills/assets/catalog-social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://glichtenthal.github.io/agent-skills/product-development/">
-  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20260919-balanced-copy">
+  <link rel="stylesheet" href="../assets/judgment-infrastructure.css?v=20261128">
 </head>
 <body class="product-page">
   <main>
-    <a class="crumb" href="../#product-development">← Agent skills catalog</a>
+    <a class="crumb" href="../#product-development">← Back to catalog</a>
     <header>
       <p class="eyebrow">Applied Judgment Systems</p>
       <h1>Product development skills</h1>
       <p>Three independent skills for planning a build, shaping the experience, and implementing the interface. Use one for a focused task, or combine them when the work calls for it.</p>
-      <div class="actions"><a class="button primary" href="https://github.com/glichtenthal/agent-skills/tree/main/applied-judgment-systems">Installation instructions</a><a class="button secondary" href="#working-together">How they work together</a></div>
+      <div class="actions"><a class="button primary" href="#install-heading">Installation instructions</a><a class="button secondary" href="#working-together">How they work together</a></div>
     </header>
     <section class="product-roles" aria-label="Choose a skill">
         <article class="product-role steward" id="steward">
@@ -27,36 +29,47 @@
           <h2>AI Project Steward</h2>
           <p>Help shape what gets built with AI: navigate consequential technical choices, carry approved decisions across sessions, and verify the intended result.</p>
           <p class="role-example"><strong>Use it on its own:</strong> Plan an integration, weigh hosting options, or carry a build across sessions without losing accepted decisions.</p>
-          <a href="../ai-project-steward/" aria-label="Read about AI Project Steward">Explore Steward <span aria-hidden="true">→</span></a>
+          <a href="../ai-project-steward/" aria-label="Explore Steward for project decisions">Explore Steward <span aria-hidden="true">→</span></a>
         </article>
         <article class="product-role director" id="director">
           <p class="role-label">Product & design</p>
           <h2>Product Design Director</h2>
           <p>Define the product experience, workflows, interaction design, and visual direction. Critique the rendered result.</p>
           <p class="role-example"><strong>Use it on its own:</strong> Turn a rough idea into a product brief, define a user flow, or review an existing interface before changing code.</p>
-          <a href="https://github.com/glichtenthal/agent-skills/tree/main/applied-judgment-systems/gtm-product-experience/skills/product-design-director" aria-label="Read about Product Design Director">Read the skill <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/glichtenthal/agent-skills/tree/main/applied-judgment-systems/gtm-product-experience/skills/product-design-director" aria-label="Read the skill for product design">Read the skill <span aria-hidden="true">→</span></a>
         </article>
         <article class="product-role engineer" id="engineer">
           <p class="role-label">Frontend engineering</p>
           <h2>Production Frontend Engineer</h2>
           <p>Implement the interface and check its behavior, visual fidelity, and technical readiness.</p>
           <p class="role-example"><strong>Use it on its own:</strong> Build from an existing brief or design, fix a responsive layout, or verify loading, empty, and error states.</p>
-          <a href="https://github.com/glichtenthal/agent-skills/tree/production-frontend-engineer-v1.3.2/applied-judgment-systems/gtm-product-experience/skills/production-frontend-engineer" aria-label="Read Production Frontend Engineer v1.3.2">Read the released skill <span aria-hidden="true">→</span></a>
+          <a href="https://github.com/glichtenthal/agent-skills/tree/production-frontend-engineer-v1.3.2/applied-judgment-systems/gtm-product-experience/skills/production-frontend-engineer" aria-label="Read the released skill for frontend engineering">Read the released skill <span aria-hidden="true">→</span></a>
         </article>
     </section>
     <section class="product-section" id="working-together" aria-labelledby="together-heading">
       <h2 id="together-heading">When a build needs all three</h2>
-      <p>For a new product interface, Steward keeps scope, decisions, and approval boundaries clear throughout the work. Director defines the experience and design, then Engineer implements it and checks the behavior. Director critiques the rendered result, and Steward checks completion against the agreed goal.</p>
+      <p>One optional handoff for a new interface. The work can move between design and engineering, and you can start or stop with whichever role fits.</p>
+      <ol class="role-flow" aria-label="An example handoff from project framing through verification">
+        <li><strong>AI Project Steward</strong><span>Frame the goal, scope, decisions, and approval boundary.</span></li>
+        <li><strong>Product Design Director</strong><span>Define the workflow, interactions, and interface states.</span></li>
+        <li><strong>Production Frontend Engineer</strong><span>Implement the interface and check its behavior.</span></li>
+        <li><strong>Design and engineering</strong><span>Review the rendered result and iterate if needed.</span></li>
+        <li><strong>AI Project Steward</strong><span>Check completion against the agreed goal.</span></li>
+      </ol>
       <p>Design and engineering can go back and forth as the work develops. A narrow frontend fix can stay with Engineer; a design review can stay with Director. One agent can apply multiple skills, or separate agents can take the roles when your setup supports it.</p>
       <div class="product-example"><h3>Example: a notification settings page</h3><p>Steward surfaces decisions about delivery services, data, and approval to send. Director defines the controls, defaults, and feedback. Engineer builds and checks the interface, including saving and error states. Use the roles that address what is still unresolved.</p></div>
     </section>
     <section class="product-section" aria-labelledby="install-heading">
       <h2 id="install-heading">Install the skills you need</h2>
-      <p>Each skill is available separately. For Codex, install the corresponding skill folders. Invoke only the roles relevant to the task; installing all three does not create three separate agents or establish a quality advantage over ordinary Codex.</p>
-      <p>For Claude Code, use Steward’s corrected <a href="https://github.com/glichtenthal/ai-project-steward/releases/download/v2.1.3-claude/ai-project-steward-2.1.3-claude-r2.zip">2.1.3 r2 ZIP</a> and <a href="https://github.com/glichtenthal/ai-project-steward/releases/download/v2.1.3-claude/STEWARD-CLAUDE-R2-SHA256SUMS">published checksum</a>. r2 corrects packaging metadata without changing instruction bytes. Steward 2.1.3 has not been validated for native claude.ai; do not treat the Claude Code download as a validated native-Claude upgrade.</p>
-      <p>The installation guide includes release downloads, platform instructions, and the limits of the recorded evaluations.</p>
-      <p>Production Frontend Engineer v1.3.2 is available as a standalone download. Its recorded validation is scoped to Codex; Claude compatibility is not established by this release.</p>
-      <div class="actions"><a href="https://github.com/glichtenthal/agent-skills/releases/download/production-frontend-engineer-v1.3.2/production-frontend-engineer-1.3.2.zip">Download Frontend v1.3.2</a><a href="https://github.com/glichtenthal/agent-skills/releases/download/production-frontend-engineer-v1.3.2/SHA256SUMS">Verify its checksum</a></div>
+      <p>Choose the skill you need, then the download for your environment.</p>
+      <h3>Claude</h3>
+      <p id="steward-claude-support">Steward 2.1.3 is verified in Claude Code. Testing in Claude Chat and Cowork is pending.</p>
+      <div class="actions"><a href="https://github.com/glichtenthal/ai-project-steward/releases/download/v2.1.3-claude/ai-project-steward-2.1.3-claude-r2.zip" aria-describedby="steward-claude-support">Download AI Project Steward for Claude</a><a href="https://github.com/glichtenthal/ai-project-steward/releases/download/v2.1.3-claude/STEWARD-CLAUDE-R2-SHA256SUMS">Verify the 2.1.3 r2 checksum</a></div>
+      <p>Product Design Director and Production Frontend Engineer 1.3.2 were tested by name in Claude Chat, Cowork, and Claude Code. In Claude, upload the ZIP in your plugin settings. In Claude Code, unzip it into your project’s <code>.claude/skills/</code> folder.</p>
+      <div class="actions"><a class="button secondary" href="https://github.com/glichtenthal/agent-skills/releases/download/product-design-director-v1.3.2/product-design-director-1.3.2-claude.zip">Download Product Design Director for Claude</a><a class="button secondary" href="https://github.com/glichtenthal/agent-skills/releases/download/production-frontend-engineer-v1.3.2/production-frontend-engineer-1.3.2-claude.zip">Download Production Frontend Engineer for Claude</a></div>
+      <h3>Codex</h3>
+      <p>Install the standalone skill folders for the roles you need.</p>
+      <div class="actions"><a href="https://github.com/glichtenthal/ai-project-steward/releases/download/v2.1.3/ai-project-steward-2.1.3-codex.zip">Download Steward 2.1.3</a><a href="https://github.com/glichtenthal/agent-skills/releases/download/product-design-director-v1.3.2/product-design-director-1.3.2.zip">Download Director 1.3.2</a><a href="https://github.com/glichtenthal/agent-skills/releases/download/production-frontend-engineer-v1.3.2/production-frontend-engineer-1.3.2.zip">Download Frontend 1.3.2</a><a href="https://github.com/glichtenthal/agent-skills/releases/download/production-frontend-engineer-v1.3.2/SHA256SUMS">Verify the Frontend checksum</a></div>
       <div class="actions"><a class="button primary" href="https://github.com/glichtenthal/agent-skills/tree/main/applied-judgment-systems">Choose skills and install</a><a class="button secondary" href="../ai-project-steward/">More about Steward</a></div>
     </section>
     <footer>Part of Greg Lichtenthal’s Judgment Infrastructure for Human-Led AI catalog.</footer>

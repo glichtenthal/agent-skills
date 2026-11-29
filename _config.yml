@@ -3,5 +3,14 @@ exclude:
   - applied-judgment-systems
   - judgment-infrastructure/briefing-room
   - judgment-infrastructure/ground-truth
-  - judgment-infrastructure/the-quorum
+  # Keep the three self-contained HTML reports available as public examples.
+  - judgment-infrastructure/the-quorum/assets
+  - judgment-infrastructure/the-quorum/agents
+  - judgment-infrastructure/the-quorum/references
+  - judgment-infrastructure/the-quorum/README.md
+  - judgment-infrastructure/the-quorum/SKILL.md
+  - judgment-infrastructure/the-quorum/LICENSE
+  - judgment-infrastructure/the-quorum/CHANGELOG.md
+  - judgment-infrastructure/the-quorum/CONTRIBUTING.md
+  - judgment-infrastructure/the-quorum/examples/quick-demo.md
   - judgment-infrastructure/test-drive

@@ -53,10 +53,6 @@
     <lastmod>2026-08-30</lastmod>
   </url>
   <url>
-    <loc>https://glichtenthal.github.io/agent-skills/building-partner/</loc>
-    <lastmod>2026-08-31</lastmod>
-  </url>
-  <url>
     <loc>https://glichtenthal.github.io/agent-skills/ai-project-steward/</loc>
     <lastmod>2026-08-31</lastmod>
   </url>
@@ -68,4 +64,5 @@
     <loc>https://glichtenthal.github.io/agent-skills/product-development/</loc>
     <lastmod>2026-09-19</lastmod>
   </url>
+  <url><loc>https://glichtenthal.github.io/agent-skills/releases/</loc></url>
 </urlset>

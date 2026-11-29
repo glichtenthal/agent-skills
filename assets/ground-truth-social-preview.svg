@@ -1,35 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc" font-family="Instrument Sans, Arial, sans-serif" fill="#1c2b34">
   <title id="title">Ground Truth</title>
-  <desc id="desc">A portable agent skill for calibrated honesty in plans, decisions, reviews, and ideas.</desc>
-  <defs>
-    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B1F3A"/>
-      <stop offset="1" stop-color="#061426"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="630" fill="#F3F5E7"/>
-  <circle cx="1092" cy="72" r="118" fill="#EDF7AE"/>
-  <circle cx="92" cy="594" r="104" fill="#D9E8F7" opacity="0.9"/>
-  <rect x="64" y="54" width="1072" height="522" rx="32" fill="url(#panel)" stroke="#E2F075" stroke-width="3"/>
-
-  <line x1="106" y1="130" x2="276" y2="130" stroke="#E2F075" stroke-width="12" stroke-linecap="round"/>
-  <circle cx="1042" cy="150" r="51" fill="#E2F075"/>
-  <circle cx="1042" cy="150" r="24" fill="#0B1F3A"/>
-  <path d="M1023 150 L1037 165 L1065 131" fill="none" stroke="#E2F075" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="106" y="214" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="61" font-weight="750">GROUND TRUTH</text>
-  <line x1="106" y1="242" x2="1094" y2="242" stroke="#E2F075" stroke-width="2" opacity="0.42"/>
-  <text x="106" y="304" fill="#E2F075" font-family="Inter, Arial, sans-serif" font-size="35" font-weight="750">CALIBRATED HONESTY FOR</text>
-  <text x="106" y="348" fill="#E2F075" font-family="Inter, Arial, sans-serif" font-size="35" font-weight="750">AGENT WORK.</text>
-  <text x="106" y="406" fill="#CFE0FF" font-family="Inter, Arial, sans-serif" font-size="22">Stress-test plans, decisions, reviews, and ideas.</text>
-  <rect x="106" y="486" width="988" height="52" rx="26" fill="#E2F075"/>
-  <text x="600" y="519" fill="#0B1F3A" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="1.2">CLAUDE + CODEX  •  PORTABLE JUDGMENT SKILL</text>
-
-  <g opacity="0.62">
-    <line x1="760" y1="326" x2="1056" y2="326" stroke="#8AB4F8" stroke-width="2"/>
-    <line x1="760" y1="372" x2="1056" y2="372" stroke="#8AB4F8" stroke-width="2"/>
-    <line x1="760" y1="418" x2="1056" y2="418" stroke="#8AB4F8" stroke-width="2"/>
-    <circle cx="792" cy="326" r="10" fill="#E2F075"/>
-    <circle cx="934" cy="372" r="10" fill="#E2F075"/>
-    <circle cx="1024" cy="418" r="10" fill="#E2F075"/>
+  <desc id="desc">Ground Truth. Pressure-test ideas. Find the weakest assumption. See what holds up. Two supports hold a loaded beam while a third shows a fracture. Claude + Codex.</desc>
+  <rect width="1200" height="630" fill="#294d40"/>
+  <rect x="10" y="10" width="1180" height="610" rx="3" fill="white"/>
+  <text x="55" y="105" font-size="66" font-weight="700">Ground Truth</text>
+  <path d="M55 140 H1145" stroke="#cbd5d3" stroke-width="2"/>
+  <g fill="#005fcc" font-size="56" font-weight="700">
+    <text x="55" y="283">PRESSURE-TEST IDEAS.</text>
   </g>
-</svg>
+  <g font-size="40">
+    <text x="55" y="371">Find the weakest assumption.</text>
+    <text x="55" y="423">See what holds up.</text>
+  </g>
+  <text x="55" y="508" fill="#005fcc" font-size="35" font-weight="700">CLAUDE + CODEX</text>
+  <g transform="translate(754 193) scale(1.27)" fill="#005fcc">
+    <path d="M135 35h22v24h16l-27 27-27-27h16z" fill="#263d4a"/>
+    <rect x="14" y="99" width="263" height="21" rx="6"/>
+    <g fill="#548ac2"><rect x="39" y="120" width="18" height="91"/><rect x="136" y="120" width="18" height="91"/></g>
+    <path d="M232 120h21v28l-18 14-3-3zm21 48v43h-21v-28z"/>
+    <path d="M22 214h52m46 0h52m44 0h52" stroke="#263d4a" stroke-width="9" stroke-linecap="round"/></g></svg>

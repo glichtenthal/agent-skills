@@ -1,26 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">AI Project Steward</title>
-  <desc id="desc">Bring your ideas to life with AI, while your judgment shapes what gets built. Technical decisions, project continuity, and verification.</desc>
-  <rect width="1200" height="630" fill="#EAF3F5"/>
-  <circle cx="1092" cy="72" r="118" fill="#D7F0E7"/>
-  <circle cx="92" cy="594" r="104" fill="#FAE7AF" opacity="0.72"/>
-  <rect x="64" y="54" width="1072" height="522" rx="32" fill="#FFFDF8" stroke="#95CABF" stroke-width="3"/>
-
-  <g transform="translate(106 92)">
-    <rect width="112" height="112" rx="27" fill="#D7F0E7"/>
-    <rect x="20" y="23" width="51" height="59" rx="11" fill="#15243A"/>
-    <rect x="45" y="37" width="51" height="59" rx="11" fill="#38A88F"/>
-    <circle cx="58" cy="59" r="19" fill="#FFFDF8" stroke="#15243A" stroke-width="4"/>
-    <path d="M48 59l7 7 14-16" fill="none" stroke="#0E7C70" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-
-  <text x="250" y="158" fill="#15243A" font-family="Inter, Arial, sans-serif" font-size="61" font-weight="750">AI PROJECT STEWARD</text>
-  <line x1="106" y1="232" x2="1094" y2="232" stroke="#C8DED9" stroke-width="2"/>
-
-  <text x="106" y="296" fill="#15243A" font-family="Inter, Arial, sans-serif" font-size="41" font-weight="750">Bring your ideas to life with AI,</text>
-  <text x="106" y="350" fill="#15243A" font-family="Inter, Arial, sans-serif" font-size="41" font-weight="750">while your judgment shapes what gets built.</text>
-  <text x="106" y="412" fill="#526070" font-family="Inter, Arial, sans-serif" font-size="23">Technical decisions. Project continuity. Verified results.</text>
-
-  <rect x="106" y="486" width="988" height="52" rx="26" fill="#D7F0E7"/>
-  <text x="600" y="519" fill="#0E6259" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="1.2">APPS  •  PROTOTYPES  •  AUTOMATIONS  •  INTEGRATIONS  •  DEPLOYMENTS</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc" font-family="Instrument Sans, Arial, sans-serif" fill="#1c2b34">
+      <title id="title">AI Project Steward</title>
+      <desc id="desc">AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Codex and Claude Code.</desc>
+      <rect width="1200" height="630" fill="#294d40"/><rect x="10" y="10" width="1180" height="610" rx="3" fill="white"/>
+      <text x="55" y="105" font-size="66" font-weight="700">AI Project Steward</text>
+      <path d="M55 140 H1145" stroke="#cbd5d3" stroke-width="2"/>
+      <g fill="#005fcc" font-size="56" font-weight="700">
+        <text x="55" y="239">SHAPE WHAT</text>
+        <text x="55" y="307">YOU BUILD WITH AI.</text>
+      </g>
+      <g font-size="40"><text x="55" y="371">Weigh the trade-offs.</text><text x="55" y="423">Carry your choices through the build.</text></g>
+      <text x="55" y="508" font-size="35" font-weight="700" fill="#005fcc">CODEX · CLAUDE CODE</text>
+      <g transform="translate(735 178) scale(1.32)"><g fill="#005fcc">
+        <path d="M111 76 140 88 74 213 48 238 52 202Z"/>
+        <path d="m141 73 24 8 59 122-5 31-22-18Z"/>
+        <path d="M122 25h25v35h-25z"/>
+        <circle cx="135" cy="78" r="38"/>
+        <circle cx="135" cy="78" r="15" fill="white"/>
+        <path d="M78 144 Q126 169 186 145" fill="none" stroke="#005fcc" stroke-width="12"/>
+        <path d="M226 238 Q188 258 146 252" fill="none" stroke="#005fcc" stroke-width="6" stroke-linecap="round"/>
+      </g></g>
+    </svg>
