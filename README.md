@@ -105,7 +105,7 @@ Applied Judgment Systems carry human-led judgment into a specific domain or stag
 
 ### [AI Project Steward](https://github.com/glichtenthal/ai-project-steward)
 
-<img src="assets/ai-project-steward-social-preview.png" width="520" alt="AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Codex and Claude Code.">
+<img src="assets/ai-project-steward-social-preview.png" width="520" alt="AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Claude + Codex.">
 
 **Bring your ideas to life with AI, while your judgment shapes what gets built.**
 

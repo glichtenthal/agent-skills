@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc" font-family="Instrument Sans, Arial, sans-serif" fill="#1c2b34">
       <title id="title">AI Project Steward</title>
-      <desc id="desc">AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Codex and Claude Code.</desc>
+      <desc id="desc">AI Project Steward. Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. Blue drafting compass. Claude + Codex.</desc>
       <rect width="1200" height="630" fill="#294d40"/><rect x="10" y="10" width="1180" height="610" rx="3" fill="white"/>
       <text x="55" y="105" font-size="66" font-weight="700">AI Project Steward</text>
       <path d="M55 140 H1145" stroke="#cbd5d3" stroke-width="2"/>
@@ -9,7 +9,7 @@
         <text x="55" y="307">YOU BUILD WITH AI.</text>
       </g>
       <g font-size="40"><text x="55" y="371">Weigh the trade-offs.</text><text x="55" y="423">Carry your choices through the build.</text></g>
-      <text x="55" y="508" font-size="35" font-weight="700" fill="#005fcc">CODEX · CLAUDE CODE</text>
+      <text x="55" y="508" font-size="35" font-weight="700" fill="#005fcc">CLAUDE + CODEX</text>
       <g transform="translate(735 178) scale(1.32)"><g fill="#005fcc">
         <path d="M111 76 140 88 74 213 48 238 52 202Z"/>
         <path d="m141 73 24 8 59 122-5 31-22-18Z"/>

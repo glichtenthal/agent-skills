@@ -137,7 +137,7 @@
     "availability": "public",
     "skill_sha256": "a67245b3797c837d58f94010ce1930352bb15865e514331b8a2dc66a748f9c16",
     "archive_sha256": "37456b38e018af03fc333c2a5940f4dd36de0d55190068a435f12d05861d88ea",
-    "runtime_evidence": "Claude Code verified. Chat and Cowork pending."
+    "runtime_evidence": "The r2 ZIP passed named-skill checks in fresh Chat and Cowork sessions after account-level installation. Both sessions matched the released instruction and metadata hashes. Cowork also produced a plan file. Claude Code has a separate CLI evaluation."
   },
   {
     "skill": "ai-project-steward",
