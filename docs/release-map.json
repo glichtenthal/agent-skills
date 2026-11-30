@@ -41,6 +41,11 @@
         "result": "did-not-load",
         "evidence": "The installed skill did not load by name."
       }
+    },
+    "chatgpt_install": {
+      "url": "https://glichtenthal.github.io/agent-skills/releases/downloads/briefing-room-1.2.1.zip",
+      "archive_sha256": "0b544dd3838641041ccba2033a93240b66439e494b33d0e0ffbed813dca4cde1",
+      "instructions_url": "https://glichtenthal.github.io/agent-skills/releases/#chatgpt-work"
     }
   },
   {
@@ -85,6 +90,11 @@
         "result": "did-not-load",
         "evidence": "The installed skill did not load by name."
       }
+    },
+    "chatgpt_install": {
+      "url": "https://glichtenthal.github.io/agent-skills/releases/downloads/ground-truth-1.2.zip",
+      "archive_sha256": "e782fe6d9d6d6eb632852e3cdf5fd1abb449eb55c31d58e7e2da44e8aefac305",
+      "instructions_url": "https://glichtenthal.github.io/agent-skills/releases/#chatgpt-work"
     }
   },
   {
@@ -129,6 +139,11 @@
         "result": "did-not-load",
         "evidence": "The installed skill did not load by name."
       }
+    },
+    "chatgpt_install": {
+      "url": "https://glichtenthal.github.io/agent-skills/releases/downloads/the-quorum-1.4.1.zip",
+      "archive_sha256": "281964dd4bf4e8a6fb1cba556eec36498ad59b9feb7429440ad5e4d098015149",
+      "instructions_url": "https://glichtenthal.github.io/agent-skills/releases/#chatgpt-work"
     }
   },
   {
@@ -173,6 +188,11 @@
         "result": "did-not-load",
         "evidence": "The installed skill did not load by name."
       }
+    },
+    "chatgpt_install": {
+      "url": "https://glichtenthal.github.io/agent-skills/releases/downloads/test-drive-1.6.1.zip",
+      "archive_sha256": "c6e3a0a0baf2e72258460cd269f61b4570c12e40187ef6c4aac8521dfeabb28d",
+      "instructions_url": "https://glichtenthal.github.io/agent-skills/releases/#chatgpt-work"
     }
   },
   {
@@ -218,6 +238,11 @@
         "result": "plugin-version-unverified",
         "evidence": "A plugin copy loaded. Its version could not be verified."
       }
+    },
+    "chatgpt_install": {
+      "url": "https://github.com/glichtenthal/ai-project-steward/releases/download/v2.1.3/ai-project-steward-2.1.3-codex.zip",
+      "archive_sha256": "89c417673beb4d35805642d9ff75a11f0a75d9c7e2077dd0fcf57a59e13790b7",
+      "instructions_url": "https://glichtenthal.github.io/agent-skills/releases/#chatgpt-work"
     }
   },
   {
@@ -264,6 +289,11 @@
         "result": "did-not-load",
         "evidence": "The installed skill did not load by name."
       }
+    },
+    "chatgpt_install": {
+      "url": "https://github.com/glichtenthal/agent-skills/releases/download/product-design-director-v1.3.2/product-design-director-1.3.2.zip",
+      "archive_sha256": "46caabb574f251a791b81e3bd7e4428404c2c8835053b3ae2a99b6c9e97973ff",
+      "instructions_url": "https://glichtenthal.github.io/agent-skills/releases/#chatgpt-work"
     }
   },
   {
@@ -310,6 +340,11 @@
         "result": "did-not-load",
         "evidence": "The installed skill did not load by name."
       }
+    },
+    "chatgpt_install": {
+      "url": "https://github.com/glichtenthal/agent-skills/releases/download/production-frontend-engineer-v1.3.2/production-frontend-engineer-1.3.2.zip",
+      "archive_sha256": "80c22c5034fde5d952159ebbd66f52950ab25bd4e62180c8818f0d44e0d9dd7c",
+      "instructions_url": "https://glichtenthal.github.io/agent-skills/releases/#chatgpt-work"
     }
   }
 ]
