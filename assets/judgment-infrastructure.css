@@ -606,3 +606,6 @@ pre {
 .release-options summary { cursor: pointer; }
 .release-options code, .release-options a { overflow-wrap: anywhere; }
 @media (max-width: 640px) { .release-options { grid-template-columns: minmax(0, 1fr); } }
+
+.role-uses h3 { margin: 0; font-size: 1.1rem; }
+.role-uses ul { display: grid; gap: 6px; margin: 8px 0 0; padding-inline-start: 1.25rem; }

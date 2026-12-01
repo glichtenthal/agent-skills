@@ -97,12 +97,12 @@
     /* Section copy is larger; the compact outlined label above it is not. */
     .section-intro p:not(.eyebrow) { color: var(--muted); font-size: 1.05rem; }
     .section-intro p.scenario-copy { text-wrap: balance; }
-    .flow { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; margin-top: 28px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .flow-step { min-width: 0; padding: 22px 20px 24px; border-left: 1px solid var(--line); }
-    .flow-step:first-child { border-left: 0; }
-    .step-number { display: inline-block; margin-bottom: 28px; color: var(--brand-deep); font-size: .82rem; font-weight: 700; letter-spacing: .08em; }
-    .flow-step h3 { color: var(--ink); font-size: 1.04rem; font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
-    .flow-step p { margin-top: 8px; color: var(--muted); font-size: .9rem; line-height: 1.52; }
+    .flow { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); list-style: none; padding: 0; margin: 20px 0 0; }
+    .flow-step { display: grid; align-content: start; gap: 8px; position: relative; min-width: 0; padding-right: 16px; }
+    .flow-step:not(:last-child)::before { content: ""; position: absolute; left: 28px; right: 0; top: 14px; border-top: 1px solid #b4c6bd; }
+    .step-number { width: 28px; height: 28px; display: grid; place-items: center; border: 1px solid #b4c6bd; border-radius: 50%; background: var(--surface-soft); color: var(--brand-deep); font-size: .8rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+    .flow-step h3 { margin: 0; font-size: 1.04rem; line-height: 1.25; }
+    .flow-step p { margin: 4px 0 0; color: var(--muted); font-size: .95rem; line-height: 1.45; }
     .comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 28px; }
     .comparison-card { padding: 30px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
     .comparison-card.stewarded { border-color: #a8cec0; background: var(--surface-soft); }
@@ -135,9 +135,11 @@
     @media (max-width: 900px) {
       .hero { gap: 22px; }
       .hero-copy { max-width: 740px; }
-      .flow { grid-template-columns: 1fr; border-bottom: 0; }
-      .flow-step { display: grid; grid-template-columns: 86px minmax(0, 1fr); gap: 20px; padding: 24px 0; border-left: 0; border-bottom: 1px solid var(--line); }
-      .step-number { margin: 0; }
+      .flow { grid-template-columns: 1fr; }
+      .flow-step { grid-template-columns: 28px minmax(0,1fr); align-items: start; gap: 12px; padding: 0 0 14px; }
+      .flow-step:last-child { padding-bottom: 0; }
+      .flow-step:not(:last-child)::before { left: 14px; top: 28px; bottom: 0; right: auto; border-top: 0; border-left: 1px solid #b4c6bd; }
+
     }
     @media (max-width: 680px) {
       main { width: min(100% - 28px, 1180px); padding: 32px 0 48px; }
@@ -152,6 +154,7 @@
       .install .actions { justify-content: flex-start; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/first-use-panel.css">
 </head>
 <body>
   <main>
@@ -161,85 +164,43 @@
         <p class="eyebrow">AI-assisted software development</p>
         <h1 id="page-title">AI Project Steward</h1>
         <p class="hero-promise"><span>Bring your ideas to life with AI,</span> <span>while your judgment shapes what gets built.</span></p>
-        <p class="mechanism">AI Project Steward helps you navigate consequential technical decisions, preserve choices throughout development, and verify that what gets built works as intended.</p>
+        <p class="mechanism">Weigh the trade-offs, keep a record of what you approve, and check the result against the goal.</p>
         <div class="actions">
           <a class="button primary" href="#install-heading">Choose your download</a>
-          <a class="button secondary" href="https://github.com/glichtenthal/ai-project-steward/tree/main/examples">See a worked scenario</a>
+          <a class="button secondary" href="https://github.com/glichtenthal/ai-project-steward/blob/main/examples/false-completion.md">Read the full example on GitHub</a>
         </div>
       </div>
       <img class="hero-art" src="../assets/ai-project-steward-social-preview.png?v=claude-codex-r2" width="1200" height="630" alt="Shape what you build with AI. Weigh the trade-offs. Carry your choices through the build. A drafting compass represents direction. Claude + Codex.">
     </section>
-    <section class="harness" aria-labelledby="harness-heading">
-      <div class="harness-intro">
-        <p class="eyebrow">Where it fits in an AI build harness</p>
-        <h2 id="harness-heading">Keep the whole build on track, from idea to working result.</h2>
-      </div>
-      <div class="harness-copy">
-        <p>For people building with AI, Steward turns goals into practical plans and makes important architecture, data, security, cost, and deployment decisions understandable. Your approvals and accepted choices remain visible as the project evolves.</p>
-        <p>For developers, it carries decisions across sessions, keeps technical tradeoffs explicit, and asks for checks of real behavior before calling work complete. It works alongside coding and design tools, not in place of their runtime, permissions, or technical safeguards.</p>
-      </div>
-    </section>
     <section class="section" aria-labelledby="scenario-heading">
       <div class="section-intro">
-        <p class="eyebrow">An example in practice</p>
-        <h2 id="scenario-heading">A polished demo is only the beginning.</h2>
-        <p class="scenario-copy">A customer dashboard may look complete while relying on sample data. Steward calls for checks of the real integration, authentication, permissions, and failure states, and makes unfinished work visible.</p>
-        <p><a class="text-link" href="https://github.com/glichtenthal/ai-project-steward/blob/main/examples/false-completion.md">See the false-completion scenario →</a></p>
+        <p class="eyebrow">Example from the Steward repository</p>
+        <h2 id="scenario-heading">The dashboard says it synced. Did it?</h2>
+        <p class="scenario-copy">The account cards look right. Click Sync and the timestamp updates. But the records still come from sample data. The button never calls the CRM.</p>
+        <p><strong>Where your approval matters.</strong> Steward can prepare the connection. Before it connects an account or uses real customer data, it asks for your approval. It then calls for checks that the records came from the CRM and that the dashboard handles a failed sync.</p>
       </div>
-    </section>
-    <section class="proof-strip" aria-label="Evaluation coverage">
-      <div class="proof-item"><span class="proof-number">10</span><span class="proof-label">Core scenarios</span><span class="proof-detail">Representative moments across an AI-assisted build.</span></div>
-      <div class="proof-item"><span class="proof-number">8</span><span class="proof-label">Steward behaviors</span><span class="proof-detail">Observable practices that shape the build process.</span></div>
-      <div class="proof-item"><span class="proof-number">2</span><span class="proof-label">Ordinary-request controls</span><span class="proof-detail">Checks that the skill stays out of unrelated work.</span></div>
     </section>
     <section class="section" aria-labelledby="flow-heading">
       <div class="section-intro">
-        <p class="eyebrow">Five-step operating flow</p>
-        <h2 id="flow-heading">A repeatable way to steward an <span class="no-wrap">AI build.</span></h2>
-        <p>The skill introduces structure where it matters without turning every implementation detail into a meeting.</p>
+        <h2 id="flow-heading">How Steward carries your choices through a build</h2>
       </div>
-      <div class="flow">
-        <article class="flow-step"><span class="step-number">01</span><div><h3>Clarify the goal</h3><p>Define the working result and the real scenarios that will prove it.</p></div></article>
-        <article class="flow-step"><span class="step-number">02</span><div><h3>Surface options</h3><p>Make consequential choices, trade-offs, and a practical recommendation visible.</p></div></article>
-        <article class="flow-step"><span class="step-number">03</span><div><h3>Set approvals</h3><p>Keep authority with the person when an action is public, costly, risky, or hard to reverse.</p></div></article>
-        <article class="flow-step"><span class="step-number">04</span><div><h3>Build with continuity</h3><p>Record accepted material decisions so the implementation stays coherent across sessions.</p></div></article>
-        <article class="flow-step"><span class="step-number">05</span><div><h3>Verify the result</h3><p>Run the relevant scenarios and separate finished behavior from placeholder work.</p></div></article>
-      </div>
+      <ol class="flow" role="list">
+        <li class="flow-step"><span class="step-number" aria-hidden="true">01</span><div><h3>Clarify the goal</h3><p>Define the working result and the real scenarios that will prove it.</p></div></li>
+        <li class="flow-step"><span class="step-number" aria-hidden="true">02</span><div><h3>Surface options</h3><p>Compare the options and what you gain or give up with each.</p></div></li>
+        <li class="flow-step"><span class="step-number" aria-hidden="true">03</span><div><h3>Set approvals</h3><p>Decide which actions need your approval before they go ahead.</p></div></li>
+        <li class="flow-step"><span class="step-number" aria-hidden="true">04</span><div><h3>Build with continuity</h3><p>Record what you chose and why, so the next session can pick up the work.</p></div></li>
+        <li class="flow-step"><span class="step-number" aria-hidden="true">05</span><div><h3>Verify the result</h3><p>Run the relevant scenarios and separate finished behavior from placeholder work.</p></div></li>
+      </ol>
     </section>
-    <section class="section" aria-labelledby="comparison-heading">
-      <div class="section-intro"><p class="eyebrow">What changes</p><h2 id="comparison-heading">The difference is in the collaboration, not just the output.</h2></div>
-      <div class="comparison">
-        <article class="comparison-card">
-          <h3>Without a steward</h3><p>AI can efficiently move from request to artifact, while the work around the artifact stays implicit.</p>
-          <ul class="comparison-list"><li>Important trade-offs emerge late or not at all.</li><li>Approval boundaries can blur as the work accelerates.</li><li>Earlier choices may disappear between sessions.</li><li>“Done” can mean output exists, not that the real use case works.</li></ul>
-        </article>
-        <article class="comparison-card stewarded">
-          <h3>With AI Project Steward</h3><p>The human and AI collaborate on the build as a whole, with decisions and verification kept in view.</p>
-          <ul class="comparison-list"><li>Material options and trade-offs are surfaced before they lock in.</li><li>Actions needing permission are held for the right approval.</li><li>Accepted decisions are recorded for the next session.</li><li>Completion is checked against the real scenario, not assumed.</li></ul>
-        </article>
-      </div>
-    </section>
-    <section class="section evidence-section" aria-labelledby="evidence-heading">
-      <div class="section-intro"><p class="eyebrow">Evidence, not just claims</p><h2 id="evidence-heading">The package makes its <span class="no-wrap">behavior inspectable.</span></h2></div>
-      <div class="evidence-grid">
-        <a class="evidence-card" href="https://github.com/glichtenthal/ai-project-steward/tree/main/examples"><h3>Worked scenarios</h3><p>Four readable examples show the prompt, surfaced choices, approval boundary, decision record, implementation, and verification.</p></a>
-        <a class="evidence-card" href="https://github.com/glichtenthal/ai-project-steward/tree/main/evals"><h3>Behavioral evaluation</h3><p>Ten cases assess stewardship behaviors and controls for ordinary requests that should not invoke it.</p></a>
-        <a class="evidence-card" href="https://github.com/glichtenthal/ai-project-steward/tree/main/evals/results"><h3>Versioned release results</h3><p>Results identify the platform, model, date, case-level outcomes, and limits instead of presenting an unsupported score.</p></a>
-      </div>
-      <p style="margin-top:22px;"><a class="text-link" href="https://github.com/glichtenthal/ai-project-steward/tree/main/evals">Review the evaluation suite →</a></p>
-    </section>
-    <section class="section" aria-labelledby="companion-heading">
-      <div class="section-intro">
-        <p class="eyebrow">Product development</p>
-        <h2 id="companion-heading">Use Steward independently or with specialist skills.</h2>
-        <p>Steward keeps project-wide scope, consequential decisions, approvals, and completion clear. For product interfaces, Product Design Director defines and critiques the experience, while Production Frontend Engineer implements and technically verifies it. Use each role when relevant; installing these complementary skills does not automatically create a team of agents.</p>
-        <p><a class="text-link" href="../product-development/">Explore the three product development skills →</a></p>
-      </div>
-    </section>
-    <section class="section install" aria-labelledby="install-heading">
+    <section class="own-work" aria-labelledby="own-work-heading">
+  <h2 id="own-work-heading">Try it on your own work</h2>
+  <p>Describe what you want to build and one choice you’re facing.</p>
+  <p>“Use AI Project Steward to compare my options. What am I trading off, what needs my approval, and how will we check that the result works?”</p>
+</section>
+<section class="section install" aria-labelledby="install-heading">
       <div>
         <h2 id="install-heading">Install it where you build.</h2>
-        <p><strong>Install in ChatGPT Work.</strong> Open <a href="https://chatgpt.com/skills">ChatGPT Skills</a>, choose <strong>Add</strong> → <strong>Upload from your computer</strong>, and select the downloaded ZIP. Start a new conversation, select <strong>Work</strong>, and type “Use AI Project Steward to help me decide what to build first.”</p>
+        <p><strong>Install in ChatGPT Work.</strong> Open <a href="https://chatgpt.com/skills">ChatGPT Skills</a>, choose <strong>Add</strong> → <strong>Upload from your computer</strong>, and select the downloaded ZIP. Start a new conversation and select <strong>Work</strong>.</p>
         <p id="claude-support">Steward 2.1.3 was tested in Claude Code and by explicit invocation in fresh Claude Chat and Cowork sessions.</p>
         <p>See the <a href="../product-development/#install-heading">installation guide</a> for setup instructions and the archive checksum.</p>
       </div>
@@ -248,8 +209,14 @@
         <a class="button secondary" href="https://github.com/glichtenthal/ai-project-steward/releases/download/v2.1.3/ai-project-steward-2.1.3-codex.zip">Download for Codex</a>
         <a class="button secondary" href="https://github.com/glichtenthal/ai-project-steward/releases/download/v2.1.3/ai-project-steward-2.1.3-codex.zip">Download for ChatGPT Work</a>
       </div>
+
     </section>
-    <footer>Part of Greg Lichtenthal’s Judgment Infrastructure for Human-Led AI catalog.</footer>
+    <section class="section" aria-labelledby="evidence-heading">
+      <div class="section-intro"><h2 id="evidence-heading">How Steward is evaluated</h2>
+        <p>The evaluation covers 10 core scenarios, eight Steward behaviors, and two controls for ordinary requests where the skill should stay out of the way.</p>
+        <p><a href="https://github.com/glichtenthal/ai-project-steward/tree/main/examples">Worked scenarios</a> · <a href="https://github.com/glichtenthal/ai-project-steward/tree/main/evals">Evaluation suite</a> · <a href="https://github.com/glichtenthal/ai-project-steward/tree/main/evals/results">Release results</a></p></div>
+    </section>
+    <footer>Use Steward on its own or alongside <a href="../product-design-director/">Product Design Director</a> for the experience and <a href="../production-frontend-engineer/">Production Frontend Engineer</a> for implementation. <a href="../product-development/">See where each skill fits in a build.</a></footer>
   </main>
 </body>
 </html>
