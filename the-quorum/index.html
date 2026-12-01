@@ -108,7 +108,13 @@
     border-top: 0;
     border-inline-start: 2px solid var(--brand-deep);
   }
-  .recommendation dt { font-weight: 700; }
+  .recommendation dt {
+    width: fit-content;
+    max-width: 100%;
+    padding-inline: 0.16em;
+    background-color: #ffeb96;
+    font-weight: 700;
+  }
   .reading-page .product-section p { text-wrap: pretty; }
   .reading-page details { border-top: 1px solid var(--line); }
   .reading-page summary { padding: 12px 0; cursor: pointer; font-weight: 650; color: var(--brand-deep); }
