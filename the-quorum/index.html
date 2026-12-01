@@ -102,6 +102,13 @@
   .sample-output > div + div { border-top: 1px solid var(--line); }
   .sample-output dt { font-weight: 650; color: var(--brand-deep); }
   .sample-output dd { margin: 3px 0 0; }
+  .sample-output .recommendation {
+    margin-block: 12px;
+    padding: 0 0 0 12px;
+    border-top: 0;
+    border-inline-start: 2px solid var(--brand-deep);
+  }
+  .recommendation dt { font-weight: 700; }
   .reading-page .product-section p { text-wrap: pretty; }
   .reading-page details { border-top: 1px solid var(--line); }
   .reading-page summary { padding: 12px 0; cursor: pointer; font-weight: 650; color: var(--brand-deep); }
@@ -128,7 +135,7 @@
   <div><dt>Where the council splits</dt><dd>The Skeptic and Operator lean toward the proven hire. The Strategist sees more upside in the second candidate if the team can support them.</dd></div>
   <div><dt>The Analyst’s question</dt><dd>Does the team need steady delivery or a change in direction? The Analyst holds off on picking a candidate until the hiring team answers.</dd></div>
   <div><dt>The Steward’s concern</dt><dd>For this hiring decision, the council uses a people-focused perspective called the Steward in place of the Reframer. Someone already on the team may deserve consideration.</dd></div>
-  <div><dt>The council’s recommendation</dt><dd>Pause the decision. Write down the mandate, check references, and look into the internal candidate before choosing. Favor the proven hire if the team needs stability and has little time for coaching, or the higher-upside candidate if the role calls for reinvention and the team can offer mentorship and time to grow.</dd></div>
+  <div class="recommendation" id="council-recommendation"><dt>The council’s recommendation</dt><dd>Pause the decision. Write down the mandate, check references, and look into the internal candidate before choosing. Favor the proven hire if the team needs stability and has little time for coaching, or the higher-upside candidate if the role calls for reinvention and the team can offer mentorship and time to grow.</dd></div>
 </dl>
 <p>Explore two more reports.  <a href="../judgment-infrastructure/the-quorum/examples/growth-allocation.html">Growth allocation</a> · <a href="../judgment-infrastructure/the-quorum/examples/side-project-leap.html">Side-project decision</a></p>
   <div class="role-uses">
