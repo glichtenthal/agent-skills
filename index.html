@@ -791,6 +791,23 @@
     }
   </style>
   <link rel="stylesheet" href="assets/judgment-infrastructure.css?v=20261129-intro">
+  <style>
+    @media (min-width: 1100px) {
+      .catalog-hub main > header { position: relative; }
+      .catalog-hub main > header::after {
+        content: "";
+        position: absolute;
+        left: 100%;
+        top: 5%;
+        height: 88%;
+        /* The main column is centered. Carry the lines across its outer margin. */
+        width: calc(50vw + min(560px, 50vw - 20px) - 100%);
+        background: url("assets/catalog-lines.svg") center / 100% 100% no-repeat;
+        mask-image: linear-gradient(to right, transparent, #000 32%);
+        pointer-events: none;
+      }
+    }
+  </style>
 </head>
 <body class="catalog-hub">
   <main>
