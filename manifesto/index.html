@@ -67,9 +67,8 @@
       color: var(--ink);
       max-width: 70ch;
       margin-bottom: 42px;
-      font-size: clamp(1.35rem, 2.2vw, 1.65rem);
-      font-weight: 600;
-      line-height: 1.38;
+      font-size: 1.08rem;
+      line-height: 1.65;
     }
     .manifesto-section {
       display: grid;
@@ -93,8 +92,6 @@
     }
     .definition p {
       color: var(--ink);
-      font-size: 1.08rem;
-      line-height: 1.5;
     }
     .capability-list {
       display: grid;
@@ -113,19 +110,15 @@
     }
     .capability-list h3 {
       margin: 0;
-      font-size: 1.12rem;
+      font-size: 1.08rem;
       line-height: 1.25;
     }
     .capability-list p {
       max-width: 38ch;
-      font-size: 1rem;
     }
     .manifesto-goal h2 { color: var(--headline-accent); }
     .manifesto-goal p {
       color: var(--ink);
-      font-size: 1.22rem;
-      font-weight: 600;
-      line-height: 1.45;
     }
     @media (max-width: 640px) {
       main {
@@ -134,7 +127,6 @@
       }
       .lead {
         margin-bottom: 34px;
-        font-size: 1.35rem;
       }
       .manifesto-section {
         margin-top: 34px;
@@ -163,7 +155,7 @@
     <section class="manifesto-section" aria-labelledby="skills-heading">
       <h2 id="skills-heading">What it looks like in practice</h2>
       <div class="definition">
-        <p><strong>Judgment infrastructure</strong> is a practical layer of portable skills that brings context, critical review, trade-offs, questions, and evidence into AI-assisted work.</p>
+        <p>Judgment infrastructure is a practical layer of portable skills that brings context, critical review, trade-offs, questions, and evidence into AI-assisted work.</p>
       </div>
       <p>Each skill stands alone; choose the one that fits the work in front of you.</p>
       <ul class="capability-list">
@@ -180,10 +172,15 @@
           <p>Brings multiple expert lenses to decisions where reasonable people may disagree.</p>
         </li>
         <li>
-          <h3><a href="../test-drive/">Test Drive</a></h3>
+          <h3 id="test-drive"><a href="../test-drive/">Test Drive</a></h3>
           <p>Turns ideas, claims, and decisions into small trials that gather evidence before commitment.</p>
         </li>
       </ul>
+    </section>
+    <section class="manifesto-section" aria-labelledby="build-heading">
+      <h2 id="build-heading">How a choice shapes a build</h2>
+      <p>When you build with AI, your judgment shapes what gets made, how it should feel to use, and what counts as working. <a href="../ai-project-steward/">AI Project Steward</a> helps you weigh trade-offs, record what you approve, and check the result against what you intended.</p>
+      <p>For example, if you want someone to review a customer message before it goes out, the tool should save a draft and wait for approval.</p>
     </section>
     <section class="manifesto-section manifesto-goal" aria-labelledby="goal-heading">
       <h2 id="goal-heading">The goal</h2>

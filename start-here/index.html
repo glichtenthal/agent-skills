@@ -134,7 +134,7 @@
       background: var(--panel);
       border: 1px solid var(--line);
     }
-    .panel, .step, .path-card {
+    .panel {
       border: 1px solid var(--line);
       border-radius: 8px;
       background: var(--panel);
@@ -143,36 +143,16 @@
       padding: 24px;
       margin-bottom: 24px;
     }
-    .flow {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 14px;
-      margin: 22px 0 28px;
+    .panel p, li { color: var(--muted); }
+    .starter { margin-top: 6px; }
+    .starter summary {
+      width: fit-content;
+      padding: 6px 0;
+      cursor: pointer;
+      color: var(--headline-accent);
+      font-weight: 600;
     }
-    .step {
-      display: grid;
-      gap: 8px;
-      padding: 18px;
-    }
-    .step span {
-      width: 34px;
-      height: 34px;
-      display: inline-grid;
-      place-items: center;
-      border-radius: 999px;
-      background: var(--navy);
-      color: var(--lime);
-      font-weight: 900;
-    }
-    .step p, .path-card p, .panel p, li {
-      color: var(--muted);
-    }
-    .paths {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 14px;
-      margin-top: 16px;
-    }
+    .starter p { margin: 4px 0 8px; }
     .choice-table {
       width: 100%;
       border-collapse: collapse;
@@ -207,7 +187,7 @@
       border-bottom: 0;
     }
     #first-use > .eyebrow { margin-bottom: 8px; }
-    .choice-table td a, .step p a { white-space: nowrap; }
+    .choice-table td a { white-space: nowrap; }
     #ready-to-build a { color: var(--headline-accent); }
 
     .audiences { margin: 12px 0 0; }
@@ -221,27 +201,6 @@
     .audiences dt { color: var(--ink); font-weight: 700; }
     .audiences dd { margin: 0; color: var(--muted); }
     .audiences > div:last-child { padding-bottom: 0; }
-    .prompt-heading {
-      margin-top: 24px;
-    }
-    .path-card {
-      padding: 18px;
-    }
-    .path-card h3 {
-      margin-bottom: 8px;
-      font-size: 1.08rem;
-    }
-    pre {
-      margin: 16px 0 0;
-      overflow-x: auto;
-      border-radius: 8px;
-      background: #0c2038;
-      color: #e9f7ff;
-      padding: 16px;
-      font-size: 0.94rem;
-      line-height: 1.45;
-      white-space: pre-wrap;
-    }
     ul {
       margin: 12px 0 0;
       padding-left: 20px;
@@ -252,7 +211,6 @@
     }
     @media (max-width: 760px) {
       main { width: min(100% - 28px, 640px); padding-top: 34px; }
-      .flow, .paths { grid-template-columns: 1fr; }
       .audiences > div { grid-template-columns: 1fr; gap: 3px; }
       .choice-table,
       .choice-table thead,
@@ -306,7 +264,7 @@
       <p class="eyebrow">Four independent skills</p>
       <h2 id="chooser-heading">Which judgment skill fits your task?</h2>
       <p class="lead">Start with the task closest to yours. Each skill works on its own.</p>
-      <table class="choice-table">
+      <table class="choice-table" id="loop">
         <thead>
           <tr>
             <th>Your task</th>
@@ -318,74 +276,44 @@
           <tr>
             <td data-label="Your task">Make sense of scattered notes, transcripts, or research</td>
             <td data-label="Start with"><a href="../briefing-room/">The Briefing Room</a></td>
-            <td data-label="Output">A brief you can think with</td>
+            <td data-label="Output">A brief you can think with
+              <details class="starter"><summary aria-label="See an example prompt for The Briefing Room">See an example prompt</summary>
+                <p>Use The Briefing Room on these notes. What do we know, what are we assuming, and which questions are still open?</p>
+              </details>
+            </td>
           </tr>
           <tr>
             <td data-label="Your task">Find weak assumptions in a claim, plan, or draft</td>
             <td data-label="Start with"><a href="../ground-truth/">Ground Truth</a></td>
-            <td data-label="Output">Weak assumptions, missing evidence, and sharper next steps</td>
+            <td data-label="Output">Weak assumptions, missing evidence, and sharper next steps
+              <details class="starter"><summary aria-label="See an example prompt for Ground Truth">See an example prompt</summary>
+                <p>Use Ground Truth on this plan. What’s the weakest assumption, what evidence is missing, and what should I check before committing?</p>
+              </details>
+            </td>
           </tr>
           <tr>
             <td data-label="Your task">Weigh the trade-offs in a consequential decision</td>
             <td data-label="Start with"><a href="../the-quorum/">The Quorum</a></td>
-            <td data-label="Output">Structured disagreement and a calibrated recommendation</td>
+            <td data-label="Output">Structured disagreement and a calibrated recommendation
+              <details class="starter"><summary aria-label="See an example prompt for The Quorum">See an example prompt</summary>
+                <p>Use The Quorum on this decision. Where do the perspectives disagree, what does the council recommend, and what would change that recommendation?</p>
+              </details>
+            </td>
           </tr>
           <tr>
             <td data-label="Your task">Test an idea before committing to it</td>
             <td data-label="Start with"><a href="../test-drive/">Test Drive</a></td>
-            <td data-label="Output">The smallest credible test and the signal that would change your mind</td>
+            <td data-label="Output">The smallest credible test and the signal that would change your mind
+              <details class="starter"><summary aria-label="See an example prompt for Test Drive">See an example prompt</summary>
+                <p>Use Test Drive on this idea. What should we try, what would we look for, and what result would change our decision?</p>
+              </details>
+            </td>
           </tr>
         </tbody>
       </table>
       <p><strong>Using ChatGPT?</strong> After installing a skill, choose <strong>Work</strong> in a new conversation and ask for it by name. <a href="../releases/#chatgpt-work">See the verified results</a>.</p>
-      <h3 class="prompt-heading">Copy/paste starts</h3>
-      <div class="paths">
-        <article class="path-card">
-          <h3>I have scattered notes or context.</h3>
-          <p>Start with The Briefing Room. It turns fragments into a brief you can think with.</p>
-          <pre>Use The Briefing Room on this messy context. Separate facts, claims, assumptions, tensions, open questions, and the best next use.</pre>
-        </article>
-        <article class="path-card">
-          <h3>I have a plan that sounds plausible.</h3>
-          <p>Start with Ground Truth. It challenges the plan before polish becomes false confidence.</p>
-          <pre>Use Ground Truth on this plan. Identify the weakest assumption, strongest counterargument, missing evidence, and what I should do before committing.</pre>
-        </article>
-        <article class="path-card">
-          <h3>I have a consequential decision.</h3>
-          <p>Start with The Quorum. It preserves disagreement and makes trade-offs visible.</p>
-          <pre>Use The Quorum on this decision. Convene the council, preserve disagreement, and give me a calibrated recommendation with a pre-mortem.</pre>
-        </article>
-        <article class="path-card">
-          <h3>I have an idea that needs evidence.</h3>
-          <p>Start with Test Drive. It designs the smallest credible test before you overcommit.</p>
-          <pre>Use Test Drive on this idea. Identify the evidence type, smallest credible test, artifact needed, connector path, approval gate, and learning loop.</pre>
-        </article>
-      </div>
-    </section>
-
-    <section class="panel" aria-labelledby="loop">
-      <h2 id="loop">Four ways to start</h2>
-      <div class="flow">
-        <article class="step">
-          <h3>Brief</h3>
-          <p><a href="../briefing-room/">The Briefing Room</a> separates the known, claimed, assumed, tense, unresolved, and useful.</p>
-        </article>
-        <article class="step">
-          <h3>Critique</h3>
-          <p><a href="../ground-truth/">Ground Truth</a> names the weakest assumption, strongest counterargument, and missing evidence.</p>
-        </article>
-        <article class="step">
-          <h3>Deliberate</h3>
-          <p><a href="../the-quorum/">The Quorum</a> convenes multiple lenses when the decision has real trade-offs.</p>
-        </article>
-        <article class="step">
-          <h3>Test</h3>
-          <p><a href="../test-drive/">Test Drive</a> turns a plausible idea, claim, or decision into an evidence-seeking trial.</p>
-        </article>
-      </div>
-      <p>You can enter the loop anywhere. A clean brief may go straight to action. A high-stakes decision may need The Quorum. A claim that only needs evidence can go directly to Test Drive.</p>
       <p id="ready-to-build"><strong>Ready to build?</strong><br>
-        <a href="../ai-project-steward/">AI Project Steward</a> helps the human and AI manage the build as a whole—from visible choices and approvals through decision continuity and verification. Use it independently, after the loop, or as the human-led operating layer within a broader AI build harness.</p>
+        <a href="../ai-project-steward/">AI Project Steward</a> helps you weigh trade-offs, record what you approve, and check the result against your goal.</p>
     </section>
 
     <section class="panel" aria-labelledby="who">
