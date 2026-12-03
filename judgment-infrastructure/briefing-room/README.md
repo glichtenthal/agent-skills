@@ -28,6 +28,8 @@ The Briefing Room separates:
 - what questions remain open
 - what next use the brief is ready for
 
+Using ChatGPT Work? [Download the skill and follow the install steps](https://glichtenthal.github.io/agent-skills/briefing-room/#install).
+
 ## Install for Claude
 
 Download `briefing-room.skill` from the [latest release](https://github.com/glichtenthal/briefing-room/releases), then add it through your Skills settings.

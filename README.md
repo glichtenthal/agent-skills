@@ -29,7 +29,7 @@ bash install.sh --target codex
 
 Use `--dry-run` to preview the installation, `--update` to replace existing copies, or `--skill the-quorum` to install one skill. AI Project Steward installs separately from the four-part judgment suite and is recommended for people who regularly build with AI; install it with `bash install.sh --skill ai-project-steward`. Run `bash install.sh --help` for all options.
 
-For Claude, import each `.skill` release through the product's Skills settings. The shell installer is for Codex.
+For Claude, import each `.skill` release through the product's Skills settings. For ChatGPT Work, [download a skill ZIP and follow the install steps](https://glichtenthal.github.io/agent-skills/releases/#chatgpt-work).
 
 For Product Design Director and Production Frontend Engineer alongside Steward, use the separate [product development installation guide](applied-judgment-systems/README.md).
 
@@ -52,7 +52,7 @@ You do not need the full loop every time. Start with the part that matches what 
 
 Turn messy context into a brief you can think with.
 
-- Install: https://github.com/glichtenthal/briefing-room/releases/download/v1.2.1/briefing-room.skill
+- Install: [Claude download](https://github.com/glichtenthal/briefing-room/releases/download/v1.2.1/briefing-room.skill) · [Codex install steps](https://github.com/glichtenthal/briefing-room#install-for-codex) · [ChatGPT Work install steps](https://glichtenthal.github.io/agent-skills/briefing-room/#install)
 - Best for: messy notes, transcripts, research dumps, meeting context, customer feedback, and personal sensemaking.
 - Quick demo: https://github.com/glichtenthal/briefing-room/blob/main/examples/quick-demo.md
 
@@ -62,7 +62,7 @@ Turn messy context into a brief you can think with.
 
 Calibrated honesty and anti-sycophancy for plans, decisions, reviews, and ideas.
 
-- Install: https://github.com/glichtenthal/ground-truth/releases/download/v1.2/ground-truth.skill
+- Install: [Claude download](https://github.com/glichtenthal/ground-truth/releases/download/v1.2/ground-truth.skill) · [Codex install steps](https://github.com/glichtenthal/ground-truth#install-for-codex) · [ChatGPT Work install steps](https://glichtenthal.github.io/agent-skills/ground-truth/#install)
 - Best for: pressure-testing ideas, reviewing work, avoiding easy validation.
 - Quick demo: https://github.com/glichtenthal/ground-truth/blob/main/examples/quick-demo.md
 
@@ -72,7 +72,7 @@ Calibrated honesty and anti-sycophancy for plans, decisions, reviews, and ideas.
 
 A five-member expert council that pressure-tests consequential decisions.
 
-- Install: https://github.com/glichtenthal/the-quorum/releases/download/v1.4.1/the-quorum.skill
+- Install: [Claude download](https://github.com/glichtenthal/the-quorum/releases/download/v1.4.1/the-quorum.skill) · [Codex install steps](https://github.com/glichtenthal/the-quorum#install-for-codex) · [ChatGPT Work install steps](https://glichtenthal.github.io/agent-skills/the-quorum/#install)
 - Best for: strategy calls, hiring decisions, build-vs-buy choices, and other consequential trade-offs.
 - Quick demo: https://github.com/glichtenthal/the-quorum/blob/main/examples/quick-demo.md
 
@@ -82,13 +82,13 @@ A five-member expert council that pressure-tests consequential decisions.
 
 Test an idea before you trust it.
 
-- Install: https://github.com/glichtenthal/test-drive/releases/download/v1.6.1/test-drive.skill
+- Install: [Claude download](https://github.com/glichtenthal/test-drive/releases/download/v1.6.1/test-drive.skill) · [Codex install steps](https://github.com/glichtenthal/test-drive#install-for-codex) · [ChatGPT Work install steps](https://glichtenthal.github.io/agent-skills/test-drive/#install)
 - Best for: testing ideas, messages, prompts, skills, strategies, decisions, and data claims before overcommitting.
 - Quick demo: https://github.com/glichtenthal/test-drive/blob/main/examples/quick-demo.md
 
 ## Compatibility
 
-These skills are designed for Claude and Codex-style agent workflows. Each repository includes its own installation instructions and Codex interface metadata.
+Use these skills in Claude, Codex, or ChatGPT Work. The [release map](https://glichtenthal.github.io/agent-skills/releases/) lists tested versions and downloads for all seven.
 
 ## How they fit together
 
@@ -111,7 +111,7 @@ Applied Judgment Systems carry human-led judgment into a specific domain or stag
 
 AI Project Steward helps you navigate consequential technical decisions, preserve choices throughout development, and verify that what gets built works as intended. It works alongside coding, design, and deployment tools, keeping significant decisions and approval boundaries visible without adding process to routine changes.
 
-- Install: https://github.com/glichtenthal/ai-project-steward/releases/latest
+- Install: [GitHub release](https://github.com/glichtenthal/ai-project-steward/releases/latest) · [ChatGPT Work install steps](https://glichtenthal.github.io/agent-skills/ai-project-steward/#install-heading)
 - Best for: human-led AI builds where data, cost, security, portability, deployment, or maintenance choices matter.
 - Four scenarios: https://github.com/glichtenthal/ai-project-steward/tree/main/examples
 - Evaluation evidence: https://github.com/glichtenthal/ai-project-steward/tree/main/evals

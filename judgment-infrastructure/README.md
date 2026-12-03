@@ -18,5 +18,5 @@ Three README release links have been changed to point to their original
 repositories from this location; the skill instructions are unchanged.
 
 For Codex, the [suite installer](../README.md#install-the-four-core-skills-for-codex)
-can install all four or an individual skill. For other supported products, use
+can install all four or an individual skill. For ChatGPT Work, [choose a ZIP and follow the install steps](https://glichtenthal.github.io/agent-skills/releases/#chatgpt-work). For Claude, use
 the installation instructions in the individual source repositories.
