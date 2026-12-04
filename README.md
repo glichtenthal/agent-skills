@@ -88,7 +88,7 @@ Test an idea before you trust it.
 
 ## Compatibility
 
-Use these skills in Claude, Codex, or ChatGPT Work. The [release map](https://glichtenthal.github.io/agent-skills/releases/) lists tested versions and downloads for all seven.
+Use these skills in Claude, Codex, or ChatGPT Work. The [release map](https://glichtenthal.github.io/agent-skills/releases/) lists tested versions and downloads for each skill.
 
 ## How they fit together
 
