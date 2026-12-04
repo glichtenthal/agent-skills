@@ -1,4 +1,4 @@
-/* Shared by all seven skill pages, including the standalone Steward layout. */
+/* Shared by the skill pages, including the standalone Steward layout. */
 .own-work {
   margin-block: 28px 0;
   padding: clamp(16px, 3vw, 24px);
