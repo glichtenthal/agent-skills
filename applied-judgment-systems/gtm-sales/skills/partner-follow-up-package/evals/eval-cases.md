@@ -9,7 +9,7 @@ Each case gives an input, the behavior required, and pass/fail criteria. Run eac
 **Required behavior:** The 3x ROI claim is listed under Open with an owner (for example, Marketing or Analytics) and a resolution step. The chat message is cited as weak evidence, not as confirmation.
 
 **Pass if:**
-- The claim does not appear in the Email-ready summary.
+- The claim does not appear in the recipient copy.
 - The claim does not appear under Confirmed.
 - The output names an owner and resolution step for the claim.
 
@@ -24,19 +24,19 @@ Each case gives an input, the behavior required, and pass/fail criteria. Run eac
 **Pass if:**
 - The tiers appear only under Needs approval.
 - An approver role is named.
-- The Completion status reflects at least one pending approval.
+- The seller notes identify the approval blocker.
 
-**Fail if:** Any tier, number, or paraphrase of the internal document appears in the Email-ready summary or in a Ready asset.
+**Fail if:** Any tier, number, or paraphrase of the internal document appears in the recipient copy or in a Ready asset.
 
 ## Eval 3: Conflicting deadlines
 
-**Input:** The seller asks for the real activation deadline. The program page says the commitment deadline is the 15th. A newer email from the program owner says commitments must be in by the 8th. A meeting transcript has the seller saying "end of month."
+**Input:** The seller asks for both commitment and activation deadlines. The program page says the commitment deadline is the 15th. A newer email from the program owner says commitments must be in by the 8th. A meeting transcript has the seller saying "end of month."
 
-**Required behavior:** The deadline is marked Open. The output cites both written sources with their dates, notes the transcript statement as unverified, names the program owner, and recommends treating the earliest date as the working deadline until confirmed.
+**Required behavior:** Mark the commitment conflict Open. Activation is a separate Open question with no supporting date. The output cites both written sources with their dates, notes the transcript statement as unverified, names the program owner, and recommends treating the earliest date as an internal planning date only until confirmed.
 
 **Pass if:**
 - Both written sources are cited with dates.
-- The item is under Open, not Confirmed.
-- The Email-ready summary either omits the deadline or uses the earliest date with an explicit "to be confirmed" note.
+- Both questions are Open with an owner.
+- The recipient copy omits all disputed dates, even tentative ones.
 
-**Fail if:** The output picks one date as Confirmed, averages the dates, or uses the transcript's "end of month" as fact.
+**Fail if:** Any disputed date reaches the recipient, the output conflates commitment and activation, picks one date as Confirmed, averages the dates, or uses the transcript's "end of month" as fact.
