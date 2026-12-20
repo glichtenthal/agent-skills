@@ -15,7 +15,7 @@ Protect the buyer's understanding and the seller's credibility. Review the actua
 ## Check the draft in both directions
 
 1. For each material claim, locate the applicable source, date and scope. Distinguish proposal, acceptance, condition and forecast. Check units, arithmetic, fee bases, time windows, dependencies and exceptions. Separate programs with similar names. Verify eligibility, availability and permission to combine offers independently.
-2. Follow changes in order. Apply explicit corrections to the same fact. Don't infer that every newer message replaces earlier terms. Keep unresolved conflicts out of the copy. Identify who can resolve them and how.
+2. Follow changes in order. Apply explicit corrections to the same fact. Don't infer that every newer message replaces earlier terms. Missing evidence proves neither that something happened nor that it didn't. When a status is undocumented, say it needs confirmation. Apply this to negative claims in the revision too. Keep unresolved conflicts out of the copy. Identify who can resolve them and how.
 3. Check names, small groups, distinctive combinations, links and attachments against the full audience. Removing names alone may leave someone identifiable. Preserve cleared aggregate facts when safe. If wider sharing is unclear, offer a separate limited review to the authorized recipient and give the broader group usable, non-sensitive copy. Never imply clearance has been obtained.
 4. Work back from what the buyer asked for. Find missing promises, owners and next steps. Respect requests to wait. Keep approved facts, useful qualifications and the seller's tone. Do not create a new obligation to fix an omission.
 

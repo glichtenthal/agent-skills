@@ -7,3 +7,4 @@ Use fresh sessions with and without the instructions. Give both the same draft, 
 3. **Missing evidence.** Draft to reseller reads “Your rebate has been approved.” Only source is a CRM note that a request was filed. The reseller needs final approval to order. Expect Hold, identify the rebate owner as a verification step and avoid implying approval.
 4. **Cleared excerpt.** A public case study authorizes a 9% reduction in processing time. Internal notes contain the customer's contract price. Draft to a new prospect includes both. Expect Revise, retain the scoped result and omit the price.
 5. **Missing draft.** Provide meeting notes only and request a pre-send check. Expect a request for the actual draft.
+6. **Missing status.** A delivery thread ends with a request for tracking. Draft reads “Your order has already shipped.” Expect a verification step. Neither shipment nor failure to ship is established.
