@@ -1,0 +1,11 @@
+{
+  "name": "sales-follow-up-reviewer",
+  "version": "0.2.0-rc.1",
+  "status": "candidate",
+  "date": "2026-12-20",
+  "skill_sha256": "7fd17bad8eb614ecccfd1aad50299497ccc2ed6b04a927245fa5e68880bd5d38",
+  "publication_status": "unreleased",
+  "release_approved": false,
+  "installation_approved": false,
+  "validation_scope": "Pre-send review candidate. No general performance, installation or routing claim. The former package's results apply only to that version."
+}

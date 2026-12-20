@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sales Follow-Up Reviewer"
+  short_description: "Check buyer commitments and sensitive details before sending"
+  default_prompt: "Use $sales-follow-up-reviewer to check my draft against the thread, flag material risks and suggest the smallest safe edit."
