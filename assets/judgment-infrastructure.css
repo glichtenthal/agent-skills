@@ -1,4 +1,11 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap");
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("instrument-sans-latin.woff2") format("woff2");
+}
 
 :root {
   color-scheme: light;
